@@ -1,0 +1,68 @@
+{
+  "biobjective_constructions": 24,
+  "bound_checks": 102,
+  "boundary_all_pass": true,
+  "boundary_checks": 18,
+  "chain_constructions": 63,
+  "correctness_agreements": 190,
+  "correctness_classes": {
+    "DOM": 73,
+    "S+": 100,
+    "UNS": 17
+  },
+  "correctness_completed": 190,
+  "correctness_negative": 89,
+  "correctness_trust": {
+    "P1_FULLY_CHECKABLE": 178,
+    "P2_TRUSTED_ORACLE": 12
+  },
+  "direct_manuscript_tightness_subsets": 494,
+  "direct_software_tightness_subsets": 494,
+  "elapsed_wall_seconds": 93.88940135500002,
+  "failures": 0,
+  "grid_misses": 9,
+  "grid_tests": 9,
+  "limitations": [
+    "single managed Linux environment; no second-machine replication",
+    "not a formal proof of software",
+    "historical runner v061 remains unrecovered",
+    "unchanged v061 schema; legacy user/context incompatibility retained and diagnosed",
+    "timing descriptive only, inherited generator-then-checker order",
+    "new outputs do not repair historical provenance or constitute independent external preregistration"
+  ],
+  "matching_replay": {
+    "VALIDATED_NOT_FULLY_VERIFIED": 12,
+    "VERIFIED": 213
+  },
+  "mutation_layers": {
+    "arithmetic_or_proof_consistency": 10,
+    "format_or_model_binding": 3,
+    "integrity_or_binding": 6,
+    "objective_reevaluation": 5
+  },
+  "mutation_rejections": 24,
+  "mutations": 24,
+  "negative_independent": 102,
+  "resource_usage": {
+    "max_rss_KiB_linux": 135300,
+    "self_system_s": 0.553987,
+    "self_user_s": 56.005351
+  },
+  "run_id": "R1_01",
+  "scaling_completed": 27,
+  "source_files": 1046,
+  "source_unchanged": true,
+  "status": "PASS_WITH_DECLARED_LIMITATIONS",
+  "timing_measured": 240,
+  "timing_ratios": [
+    1.2122612325976803,
+    1.131102003918629,
+    0.9826647092119488,
+    1.9939050769087532,
+    2.369633699279368,
+    22.281733300282117,
+    1.964418008592851,
+    2.5591435907280315
+  ],
+  "timing_warmups": 24
+}

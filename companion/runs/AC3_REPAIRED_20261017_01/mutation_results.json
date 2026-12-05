@@ -1,0 +1,194 @@
+[
+  {
+    "error_code": "OUTCOME_MISMATCH",
+    "layer": "objective_reevaluation",
+    "mutation": "atom_outcome",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2001_hash_control"
+  },
+  {
+    "error_code": "NEGATIVE_COORDINATE_SUM",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "coordinate_sum",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2002_epsilon_q42"
+  },
+  {
+    "error_code": "NEGATIVE_COEFFICIENT_SUM",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "coefficient_sum",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2002_hash_control"
+  },
+  {
+    "error_code": "DECISION_DIGEST_MISMATCH",
+    "layer": "integrity_or_binding",
+    "mutation": "decision_digest",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2003_hash_control"
+  },
+  {
+    "error_code": "INSTANCE_DIGEST_MISMATCH",
+    "layer": "integrity_or_binding",
+    "mutation": "instance_digest",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2004_hash_control"
+  },
+  {
+    "error_code": "NEGATIVE_MARGIN",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "strict_margin",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2005_hash_control"
+  },
+  {
+    "error_code": "OUTCOME_MISMATCH",
+    "layer": "objective_reevaluation",
+    "mutation": "candidate_outcome",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2001_hash_control"
+  },
+  {
+    "error_code": "PROBLEM_TYPE_MISMATCH",
+    "layer": "format_or_model_binding",
+    "mutation": "problem_type",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2002_hash_control"
+  },
+  {
+    "error_code": "OUTCOME_MISMATCH",
+    "layer": "objective_reevaluation",
+    "mutation": "atom_outcome",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2003_hash_control"
+  },
+  {
+    "error_code": "NEGATIVE_COORDINATE_SUM",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "coordinate_sum",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2004_hash_control"
+  },
+  {
+    "error_code": "NEGATIVE_COEFFICIENT_SUM",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "coefficient_sum",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2005_hash_control"
+  },
+  {
+    "error_code": "DECISION_DIGEST_MISMATCH",
+    "layer": "integrity_or_binding",
+    "mutation": "decision_digest",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p4_s2002_epsilon_q42"
+  },
+  {
+    "error_code": "DECISION_DIGEST_MISMATCH",
+    "layer": "integrity_or_binding",
+    "mutation": "candidate_digest",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2001_epsilon_q42"
+  },
+  {
+    "error_code": "OUTCOME_MISMATCH",
+    "layer": "objective_reevaluation",
+    "mutation": "candidate_outcome",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2003_epsilon_q42"
+  },
+  {
+    "error_code": "PROBLEM_TYPE_MISMATCH",
+    "layer": "format_or_model_binding",
+    "mutation": "problem_type",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2004_epsilon_q42"
+  },
+  {
+    "error_code": "ASSIGNMENT_MINIMUM",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "oracle_minimum",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p2_s2005_epsilon_q42"
+  },
+  {
+    "error_code": "POSITIVE_WEIGHT_FLOOR",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "weight_floor",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2001_epsilon_q42"
+  },
+  {
+    "error_code": "POSITIVE_CANDIDATE_VALUE",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "candidate_scalar",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2002_epsilon_q42"
+  },
+  {
+    "error_code": "POSITIVE_SCALAR_MINIMUM",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "scalar_minimum",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2003_epsilon_q42"
+  },
+  {
+    "error_code": "INSTANCE_DIGEST_MISMATCH",
+    "layer": "integrity_or_binding",
+    "mutation": "instance_digest",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2004_epsilon_q42"
+  },
+  {
+    "error_code": "DECISION_DIGEST_MISMATCH",
+    "layer": "integrity_or_binding",
+    "mutation": "candidate_digest",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p3_s2005_epsilon_q42"
+  },
+  {
+    "error_code": "OUTCOME_MISMATCH",
+    "layer": "objective_reevaluation",
+    "mutation": "candidate_outcome",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p4_s2001_epsilon_q42"
+  },
+  {
+    "error_code": "PROBLEM_TYPE_MISMATCH",
+    "layer": "format_or_model_binding",
+    "mutation": "problem_type",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p4_s2001_hash_control"
+  },
+  {
+    "error_code": "ASSIGNMENT_MINIMUM",
+    "layer": "arithmetic_or_proof_consistency",
+    "mutation": "oracle_minimum",
+    "rejected": true,
+    "resealed": true,
+    "source_case": "assignment_p4_s2003_epsilon_q42"
+  }
+]

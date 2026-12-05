@@ -1,0 +1,13 @@
+B,crossing_pairs,efficient_candidate_pairs,maximum_minimum_mass,efficient_maximum_minimum_mass,claimed_extremal_mass,attaining_example,passed
+1,3,0,3,,3,"{""u"":[0,-1],""v"":[-1,1],""coefficients"":[2,1]}",True
+2,25,5,5,5,5,"{""u"":[1,-1],""v"":[-2,1],""coefficients"":[3,2]}",True
+3,96,33,8,8,8,"{""u"":[1,-2],""v"":[-2,3],""coefficients"":[5,3]}",True
+4,256,112,12,12,12,"{""u"":[2,-3],""v"":[-3,4],""coefficients"":[7,5]}",True
+5,563,288,16,16,16,"{""u"":[3,-4],""v"":[-4,5],""coefficients"":[9,7]}",True
+6,1073,605,20,20,20,"{""u"":[4,-5],""v"":[-5,6],""coefficients"":[11,9]}",True
+7,1880,1145,24,24,24,"{""u"":[5,-6],""v"":[-6,7],""coefficients"":[13,11]}",True
+8,3056,1968,28,28,28,"{""u"":[6,-7],""v"":[-7,8],""coefficients"":[15,13]}",True
+9,4715,3176,32,32,32,"{""u"":[7,-8],""v"":[-8,9],""coefficients"":[17,15]}",True
+10,6961,4861,36,36,36,"{""u"":[8,-9],""v"":[-9,10],""coefficients"":[19,17]}",True
+11,9944,7161,40,40,40,"{""u"":[9,-10],""v"":[-10,11],""coefficients"":[21,19]}",True
+12,13752,10152,44,44,44,"{""u"":[10,-11],""v"":[-11,12],""coefficients"":[23,21]}",True

@@ -1,0 +1,920 @@
+[
+  {
+    "H_p_pool_B": 372,
+    "case_id": "assignment_p2_s2001_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 93,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 204,
+    "case_id": "assignment_p2_s2002_epsilon_q42",
+    "mass": 163,
+    "p": 2,
+    "pool_B": 51,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 364,
+    "case_id": "assignment_p2_s2002_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 91,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 520,
+    "case_id": "assignment_p2_s2003_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 130,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 548,
+    "case_id": "assignment_p2_s2004_hash_control",
+    "mass": 93,
+    "p": 2,
+    "pool_B": 137,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 184,
+    "case_id": "assignment_p2_s2005_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 46,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 1021606,
+    "case_id": "assignment_p3_s2001_hash_control",
+    "mass": 107,
+    "p": 3,
+    "pool_B": 256,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 206158,
+    "case_id": "assignment_p3_s2002_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 115,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 974279,
+    "case_id": "assignment_p3_s2003_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 250,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 72082,
+    "case_id": "assignment_p3_s2004_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 68,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 817475,
+    "case_id": "assignment_p3_s2005_hash_control",
+    "mass": 139,
+    "p": 3,
+    "pool_B": 229,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 43614208,
+    "case_id": "assignment_p4_s2002_epsilon_q42",
+    "mass": 7,
+    "p": 4,
+    "pool_B": 88,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 131096512,
+    "case_id": "assignment_p4_s2002_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 127,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 110592000,
+    "case_id": "assignment_p4_s2003_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 120,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 360,
+    "case_id": "explicit_p2_s1001_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 90,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 292,
+    "case_id": "explicit_p2_s1002_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 73,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 400,
+    "case_id": "explicit_p2_s1003_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 100,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 216,
+    "case_id": "explicit_p2_s1004_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 54,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 384,
+    "case_id": "explicit_p2_s1005_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 96,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 332,
+    "case_id": "explicit_p2_s1006_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 83,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 240,
+    "case_id": "explicit_p2_s1007_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 60,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 384,
+    "case_id": "explicit_p2_s1009_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 96,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 452,
+    "case_id": "explicit_p2_s1010_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 113,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 368,
+    "case_id": "explicit_p2_s1011_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 92,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 88,
+    "case_id": "explicit_p2_s1012_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 22,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 152,
+    "case_id": "explicit_p2_s1013_epsilon_q42",
+    "mass": 86,
+    "p": 2,
+    "pool_B": 38,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 336,
+    "case_id": "explicit_p2_s1013_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 84,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 236,
+    "case_id": "explicit_p2_s1015_epsilon_q42",
+    "mass": 102,
+    "p": 2,
+    "pool_B": 59,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 320,
+    "case_id": "explicit_p2_s1015_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 80,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 76384,
+    "case_id": "explicit_p3_s1002_hash_control",
+    "mass": 71,
+    "p": 3,
+    "pool_B": 70,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 146672,
+    "case_id": "explicit_p3_s1003_hash_control",
+    "mass": 89,
+    "p": 3,
+    "pool_B": 97,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 117990,
+    "case_id": "explicit_p3_s1005_epsilon_q42",
+    "mass": 1834,
+    "p": 3,
+    "pool_B": 87,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 146672,
+    "case_id": "explicit_p3_s1005_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 97,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 217054,
+    "case_id": "explicit_p3_s1006_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 118,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 67904,
+    "case_id": "explicit_p3_s1007_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 66,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 131941,
+    "case_id": "explicit_p3_s1008_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 92,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 76384,
+    "case_id": "explicit_p3_s1009_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 70,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 152783,
+    "case_id": "explicit_p3_s1010_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 99,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 97288,
+    "case_id": "explicit_p3_s1011_hash_control",
+    "mass": 83,
+    "p": 3,
+    "pool_B": 79,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 149712,
+    "case_id": "explicit_p3_s1013_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 98,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 143664,
+    "case_id": "explicit_p3_s1014_hash_control",
+    "mass": 77,
+    "p": 3,
+    "pool_B": 96,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 117990,
+    "case_id": "explicit_p3_s1015_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 87,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 2985984,
+    "case_id": "explicit_p4_s1002_epsilon_q42",
+    "mass": 1671,
+    "p": 4,
+    "pool_B": 36,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 45118016,
+    "case_id": "explicit_p4_s1003_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 89,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 82881856,
+    "case_id": "explicit_p4_s1004_hash_control",
+    "mass": 74,
+    "p": 4,
+    "pool_B": 109,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 43614208,
+    "case_id": "explicit_p4_s1005_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 88,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 19248832,
+    "case_id": "explicit_p4_s1006_hash_control",
+    "mass": 60,
+    "p": 4,
+    "pool_B": 67,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 7077888,
+    "case_id": "explicit_p4_s1007_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 48,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 45118016,
+    "case_id": "explicit_p4_s1009_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 89,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 45118016,
+    "case_id": "explicit_p4_s1010_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 89,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 54872000,
+    "case_id": "explicit_p4_s1011_hash_control",
+    "mass": 32,
+    "p": 4,
+    "pool_B": 95,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 29218112,
+    "case_id": "explicit_p4_s1012_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 77,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 56623104,
+    "case_id": "explicit_p4_s1013_hash_control",
+    "mass": 54,
+    "p": 4,
+    "pool_B": 96,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 37933056,
+    "case_id": "explicit_p4_s1015_hash_control",
+    "mass": 14,
+    "p": 4,
+    "pool_B": 84,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 120,
+    "case_id": "knapsack_p2_s4001_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 30,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 480,
+    "case_id": "knapsack_p2_s4002_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 120,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 852,
+    "case_id": "knapsack_p2_s4003_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 213,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 364,
+    "case_id": "knapsack_p2_s4004_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 91,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 74217,
+    "case_id": "knapsack_p3_s4001_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 69,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 50647,
+    "case_id": "knapsack_p3_s4002_epsilon_q42",
+    "mass": 2,
+    "p": 3,
+    "pool_B": 57,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 271614,
+    "case_id": "knapsack_p3_s4002_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 132,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 346080,
+    "case_id": "knapsack_p3_s4003_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 149,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 369696,
+    "case_id": "knapsack_p3_s4004_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 154,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 267089984,
+    "case_id": "knapsack_p4_s4001_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 161,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 48228544,
+    "case_id": "knapsack_p4_s4002_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 91,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 247673152,
+    "case_id": "knapsack_p4_s4003_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 157,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 87528384,
+    "case_id": "knapsack_p4_s4004_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 111,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 21341,
+    "case_id": "reference_assignment_negative_p3",
+    "mass": 1379,
+    "p": 3,
+    "pool_B": 37,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 12,
+    "case_id": "reference_binary_negative_p2",
+    "mass": 2,
+    "p": 2,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 141,
+    "case_id": "reference_explicit_tight_negative_p3",
+    "mass": 3,
+    "p": 3,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 16,
+    "case_id": "reference_shortest_path_negative_p2",
+    "mass": 2,
+    "p": 2,
+    "pool_B": 4,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 8,
+    "case_id": "shortest_path_L100_p2_unsupported",
+    "mass": 2,
+    "p": 2,
+    "pool_B": 2,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 141,
+    "case_id": "shortest_path_L100_p3_unsupported",
+    "mass": 3,
+    "p": 3,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 4096,
+    "case_id": "shortest_path_L100_p4_unsupported",
+    "mass": 4,
+    "p": 4,
+    "pool_B": 4,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 8,
+    "case_id": "shortest_path_L20_p2_unsupported",
+    "mass": 2,
+    "p": 2,
+    "pool_B": 2,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 141,
+    "case_id": "shortest_path_L20_p3_unsupported",
+    "mass": 3,
+    "p": 3,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 4096,
+    "case_id": "shortest_path_L20_p4_unsupported",
+    "mass": 4,
+    "p": 4,
+    "pool_B": 4,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 8,
+    "case_id": "shortest_path_L400_p2_unsupported",
+    "mass": 2,
+    "p": 2,
+    "pool_B": 2,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 141,
+    "case_id": "shortest_path_L400_p3_unsupported",
+    "mass": 3,
+    "p": 3,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 4096,
+    "case_id": "shortest_path_L400_p4_unsupported",
+    "mass": 4,
+    "p": 4,
+    "pool_B": 4,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 96,
+    "case_id": "shortest_path_p2_s3001_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 24,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 200,
+    "case_id": "shortest_path_p2_s3002_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 50,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 188,
+    "case_id": "shortest_path_p2_s3003_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 47,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 212,
+    "case_id": "shortest_path_p2_s3004_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 53,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 340,
+    "case_id": "shortest_path_p2_s3005_hash_control",
+    "mass": 1,
+    "p": 2,
+    "pool_B": 85,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 67904,
+    "case_id": "shortest_path_p3_s3001_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 66,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 69977,
+    "case_id": "shortest_path_p3_s3002_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 67,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 47156,
+    "case_id": "shortest_path_p3_s3003_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 55,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 112627,
+    "case_id": "shortest_path_p3_s3004_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 85,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 50647,
+    "case_id": "shortest_path_p3_s3005_hash_control",
+    "mass": 1,
+    "p": 3,
+    "pool_B": 57,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 24897088,
+    "case_id": "shortest_path_p4_s3001_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 73,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 32768000,
+    "case_id": "shortest_path_p4_s3002_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 80,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 1000000,
+    "case_id": "shortest_path_p4_s3003_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 25,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 4741632,
+    "case_id": "shortest_path_p4_s3004_hash_control",
+    "mass": 1,
+    "p": 4,
+    "pool_B": 42,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 8,
+    "case_id": "tight_explicit_p2",
+    "mass": 2,
+    "p": 2,
+    "pool_B": 2,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 141,
+    "case_id": "tight_explicit_p3",
+    "mass": 3,
+    "p": 3,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 4096,
+    "case_id": "tight_explicit_p4",
+    "mass": 4,
+    "p": 4,
+    "pool_B": 4,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 174693,
+    "case_id": "tight_explicit_p5",
+    "mass": 5,
+    "p": 5,
+    "pool_B": 5,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 12,
+    "case_id": "timing_binary_negative_p2",
+    "mass": 2,
+    "p": 2,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 141,
+    "case_id": "timing_shortest_L400_p3_unsupported",
+    "mass": 3,
+    "p": 3,
+    "pool_B": 3,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 4096,
+    "case_id": "timing_shortest_L400_p4_unsupported",
+    "mass": 4,
+    "p": 4,
+    "pool_B": 4,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  },
+  {
+    "H_p_pool_B": 4096,
+    "case_id": "timing_tight_explicit_p4",
+    "mass": 4,
+    "p": 4,
+    "pool_B": 4,
+    "scope": "bound on selected generator pool, not verification of an implicit global B",
+    "within_bound": true
+  }
+]

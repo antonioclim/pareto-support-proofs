@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "shortest_path_independent_qa/run_invariant_qa.py",
+    "--source-root",
+    "companion/engine_v0.6.2",
+    "--frozen-oracle-sha256",
+    "f796349e5492aae893f315b2a8fe7ddcac924b15e4cf8da05b0b4e278ffa4696"
+  ],
+  "limits": {
+    "wall_seconds": 600,
+    "CPU_soft_seconds": 580,
+    "CPU_hard_seconds": 585,
+    "address_space_bytes": 536870912
+  },
+  "purpose": "Exact correctness QA, no timing benchmark"
+}

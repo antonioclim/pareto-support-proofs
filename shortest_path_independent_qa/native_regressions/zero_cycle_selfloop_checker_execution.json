@@ -1,0 +1,23 @@
+{
+  "command": [
+    "python",
+    "-I",
+    "companion/engine_v0.6.2/checker/verify_certificate.py",
+    "--instance",
+    "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_instance.json",
+    "--certificate",
+    "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_certificate.json",
+    "--require-p1",
+    "--report",
+    "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_checker_report.json"
+  ],
+  "elapsed_s": 0.09323868800129276,
+  "limits": {
+    "address_space_bytes": 268435456,
+    "cpu_s": 2,
+    "wall_s": 3
+  },
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "{\"certificate_digest\":\"sha256:b5a40674bcd10355682427975b331373091527a19c5d923947ff680e68c633ae\",\"checker\":{\"dependencies\":\"python-standard-library-only\",\"name\":\"pareto-support-checker\",\"version\":\"0.6.1\"},\"claim\":\"positive_weight_supportable\",\"instance_digest\":\"sha256:81e1a7e6ab2af73fad31de48bb2b8c3055aee267520d5a1c887aed1a8fca0ec2\",\"objective_dimension\":2,\"status\":\"VERIFIED\",\"trusted_global_optimisation_calls\":0,\"verification_level\":\"P1_FULLY_CHECKABLE\",\"weight_floor\":\"1/2\"}\n"
+}

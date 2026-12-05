@@ -1,0 +1,63 @@
+{
+  "candidate": {
+    "decision": {
+      "id": "x0"
+    },
+    "decision_digest": "sha256:6d297b49b9fa7f1100480b3a463da2cbd5aaf96f2ddb4769b3832662f74853d7",
+    "outcome": [
+      "1",
+      "0"
+    ]
+  },
+  "canonicalisation": "psp-json-c14n-1",
+  "claim": "nonnegative_weight_supportable",
+  "format": "pareto-support-certificate",
+  "instance_digest": "sha256:f4479963d2538d32056c4b0da52893e1380c50733eed0ab264522d9621547743",
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalisation": "psp-json-c14n-1",
+    "certificate_digest": "sha256:f190a713cb1a468a50789cc5a83159d7d90f33a9c0c806a806bb1ba242cbfe6b"
+  },
+  "positive_payload": {
+    "candidate_scalar_value": "0/1",
+    "oracle": {
+      "adapter": "explicit_enumeration_exact_v1",
+      "proof": {
+        "minimiser_decision": {
+          "id": "x0"
+        },
+        "minimiser_outcome": [
+          "1",
+          "0"
+        ],
+        "minimum_value": "0/1",
+        "tie_break": "canonical-decision-order"
+      },
+      "proof_type": "explicit_enumeration_v1"
+    },
+    "scalar_minimum": "0/1",
+    "weight_floor": "0/1",
+    "weights": [
+      "0/1",
+      "1/1"
+    ]
+  },
+  "problem_type": "explicit_image",
+  "provenance": {
+    "algorithm": "exact-exchange-v1",
+    "context": {
+      "case_id": "zero_weight_dominated_candidate",
+      "protocol_sha256": "e71dca82dce343f404abcfd307337482ebc08c95a62be1827e37d2a9a039590f"
+    },
+    "deterministic": true,
+    "exact_arithmetic": "fractions.Fraction",
+    "generator": {
+      "name": "pareto-support-proofs",
+      "version": "0.6.1"
+    },
+    "oracle_adapter": "explicit_enumeration_exact_v1",
+    "trace_digest": "sha256:e49dadfb61baf7420c2c46af27a2bf1772445fb337434f2cefdbbba484c0e3e8"
+  },
+  "schema_version": "1.0.0",
+  "trust_level": "P1_FULLY_CHECKABLE"
+}

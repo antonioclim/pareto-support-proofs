@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="78mm" viewBox="0 0 640 312">
+<rect width="640" height="312" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="12" fill="black" stroke="none">
+<line x1="43" y1="30" x2="43" y2="266" stroke="black" stroke-width="1.3"/>
+<line x1="43" y1="266" x2="279" y2="266" stroke="black" stroke-width="1.3"/>
+<line x1="43" y1="266" x2="43" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="43" y="285" font-size="11" text-anchor="middle">0</text>
+<line x1="39" y1="266" x2="43" y2="266" stroke="black" stroke-width="1.3"/>
+<text x="34" y="270" font-size="11" text-anchor="end">0</text>
+<line x1="85" y1="266" x2="85" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="85" y="285" font-size="11" text-anchor="middle">2</text>
+<line x1="39" y1="224" x2="43" y2="224" stroke="black" stroke-width="1.3"/>
+<text x="34" y="228" font-size="11" text-anchor="end">2</text>
+<line x1="127" y1="266" x2="127" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="127" y="285" font-size="11" text-anchor="middle">4</text>
+<line x1="39" y1="182" x2="43" y2="182" stroke="black" stroke-width="1.3"/>
+<text x="34" y="186" font-size="11" text-anchor="end">4</text>
+<line x1="169" y1="266" x2="169" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="169" y="285" font-size="11" text-anchor="middle">6</text>
+<line x1="39" y1="140" x2="43" y2="140" stroke="black" stroke-width="1.3"/>
+<text x="34" y="144" font-size="11" text-anchor="end">6</text>
+<line x1="211" y1="266" x2="211" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="211" y="285" font-size="11" text-anchor="middle">8</text>
+<line x1="39" y1="98" x2="43" y2="98" stroke="black" stroke-width="1.3"/>
+<text x="34" y="102" font-size="11" text-anchor="end">8</text>
+<line x1="253" y1="266" x2="253" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="253" y="285" font-size="11" text-anchor="middle">10</text>
+<line x1="39" y1="56" x2="43" y2="56" stroke="black" stroke-width="1.3"/>
+<text x="34" y="60" font-size="11" text-anchor="end">10</text>
+<text x="153" y="307" font-size="13" text-anchor="middle">F₁</text>
+<text x="23" y="26" font-size="13" text-anchor="middle">F₂</text>
+<text x="46" y="26" font-size="13" text-anchor="start">(a)</text>
+<line x1="43" y1="56" x2="253" y2="266" stroke="black" stroke-width="1.3" stroke-dasharray="5 4"/>
+<circle cx="43" cy="56" r="3.5" fill="black"/>
+<text x="51" y="48" font-size="13" text-anchor="start">y¹</text>
+<circle cx="253" cy="266" r="3.5" fill="black"/>
+<text x="260" y="258" font-size="13" text-anchor="start">y²</text>
+<rect x="123" y="178" width="8" height="8" fill="black"/>
+<text x="136" y="176" font-size="13" text-anchor="start">y⁰</text>
+<line x1="43" y1="98" x2="211" y2="266" stroke="black" stroke-width="1.8"/>
+<text x="108" y="61" font-size="12" text-anchor="start">λ = (1/2, 1/2)</text>
+<text x="68" y="230" font-size="12" text-anchor="start">supportable</text>
+<line x1="365" y1="30" x2="365" y2="266" stroke="black" stroke-width="1.3"/>
+<line x1="365" y1="266" x2="601" y2="266" stroke="black" stroke-width="1.3"/>
+<line x1="365" y1="266" x2="365" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="365" y="285" font-size="11" text-anchor="middle">0</text>
+<line x1="361" y1="266" x2="365" y2="266" stroke="black" stroke-width="1.3"/>
+<text x="356" y="270" font-size="11" text-anchor="end">0</text>
+<line x1="407" y1="266" x2="407" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="407" y="285" font-size="11" text-anchor="middle">2</text>
+<line x1="361" y1="224" x2="365" y2="224" stroke="black" stroke-width="1.3"/>
+<text x="356" y="228" font-size="11" text-anchor="end">2</text>
+<line x1="449" y1="266" x2="449" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="449" y="285" font-size="11" text-anchor="middle">4</text>
+<line x1="361" y1="182" x2="365" y2="182" stroke="black" stroke-width="1.3"/>
+<text x="356" y="186" font-size="11" text-anchor="end">4</text>
+<line x1="491" y1="266" x2="491" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="491" y="285" font-size="11" text-anchor="middle">6</text>
+<line x1="361" y1="140" x2="365" y2="140" stroke="black" stroke-width="1.3"/>
+<text x="356" y="144" font-size="11" text-anchor="end">6</text>
+<line x1="533" y1="266" x2="533" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="533" y="285" font-size="11" text-anchor="middle">8</text>
+<line x1="361" y1="98" x2="365" y2="98" stroke="black" stroke-width="1.3"/>
+<text x="356" y="102" font-size="11" text-anchor="end">8</text>
+<line x1="575" y1="266" x2="575" y2="270" stroke="black" stroke-width="1.3"/>
+<text x="575" y="285" font-size="11" text-anchor="middle">10</text>
+<line x1="361" y1="56" x2="365" y2="56" stroke="black" stroke-width="1.3"/>
+<text x="356" y="60" font-size="11" text-anchor="end">10</text>
+<text x="475" y="307" font-size="13" text-anchor="middle">F₁</text>
+<text x="345" y="26" font-size="13" text-anchor="middle">F₂</text>
+<text x="368" y="26" font-size="13" text-anchor="start">(b)</text>
+<line x1="365" y1="56" x2="575" y2="266" stroke="black" stroke-width="1.3" stroke-dasharray="5 4"/>
+<circle cx="365" cy="56" r="3.5" fill="black"/>
+<text x="373" y="48" font-size="13" text-anchor="start">y¹</text>
+<circle cx="575" cy="266" r="3.5" fill="black"/>
+<text x="582" y="258" font-size="13" text-anchor="start">y²</text>
+<rect x="487" y="136" width="8" height="8" fill="black"/>
+<text x="500" y="134" font-size="13" text-anchor="start">y⁰</text>
+<polygon points="470,156 475,161 470,166 465,161" fill="white" stroke="black" stroke-width="1.4"/>
+<line x1="470" y1="161" x2="491" y2="140" stroke="black" stroke-width="1.6"/>
+<text x="462" y="179" font-size="12" text-anchor="end">ȳ = (5,5)</text>
+<text x="423" y="59" font-size="12" text-anchor="start">nondominated,</text>
+<text x="423" y="76" font-size="12" text-anchor="start">unsupported</text>
+<text x="385" y="222" font-size="12" text-anchor="start">a = (1,1);  η = 1</text>
+<text x="385" y="240" font-size="12" text-anchor="start">q = (1/2, 1/2)</text>
+</g></svg>

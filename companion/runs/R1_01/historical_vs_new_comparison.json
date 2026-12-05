@@ -1,0 +1,1577 @@
+[
+  {
+    "case_id": "assignment_n20_p2_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n20_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n20_p4_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n40_p2_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n40_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n40_p4_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n60_p2_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n60_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_n60_p4_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p2_s2005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p3_s2005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "assignment_p4_s2005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1006_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1006_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1007_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1007_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1008_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1008_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1009_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1009_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1010_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1010_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1011_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1011_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1012_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1012_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1013_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1013_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1014_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1014_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1015_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p2_s1015_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1006_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1006_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1007_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1007_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1008_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1008_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1009_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1009_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1010_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1010_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1011_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1011_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1012_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1012_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1013_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1013_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1014_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1014_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1015_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p3_s1015_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1006_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1006_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1007_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1007_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1008_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1008_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1009_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1009_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1010_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1010_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1011_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1011_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1012_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1012_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1013_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1013_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1014_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1014_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1015_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "explicit_p4_s1015_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p2_s4004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p3_s4004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "knapsack_p4_s4004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "narrow_interval_q100000",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "narrow_interval_q1000000",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "narrow_interval_q10000000",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_assignment_negative_p3",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_assignment_positive_p3",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_binary_negative_p2",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_binary_positive_p3_p2",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_explicit_boundary_support_p2",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_explicit_positive_p2",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_explicit_tight_negative_p3",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_shortest_path_negative_p2",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "reference_shortest_path_positive_p3",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L100_p2_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L100_p2_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L100_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L100_p3_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L100_p4_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L100_p4_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L20_p2_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L20_p2_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L20_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L20_p3_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L20_p4_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L20_p4_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L400_p2_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L400_p2_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L400_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L400_p3_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L400_p4_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_L400_p4_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p2_s3005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p3_s3005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3001_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3001_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3002_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3002_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3003_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3003_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3004_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3004_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3005_epsilon_q42",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "shortest_path_p4_s3005_hash_control",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "tight_explicit_p2",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "tight_explicit_p3",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "tight_explicit_p4",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "tight_explicit_p5",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_assignment_n40_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_assignment_n60_p4_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_binary_negative_p2",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_narrow_interval_q1000000",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_shortest_L400_p3_supportable",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_shortest_L400_p3_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_shortest_L400_p4_unsupported",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  },
+  {
+    "case_id": "timing_tight_explicit_p4",
+    "same_candidate": true,
+    "same_mathematical_certificate": true,
+    "same_semantic_instance": true,
+    "same_trace_bytes": true
+  }
+]

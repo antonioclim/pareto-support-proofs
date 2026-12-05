@@ -1,0 +1,104 @@
+{
+  "status": "INVARIANT_REDERIVED_AND_FIXED_QA_PASSED",
+  "canonical_defect_id": "CODE-001",
+  "proof_audit_alias": "MATH-C01",
+  "count_same_defect_once": true,
+  "QA_input_files_unchanged": true,
+  "consulted_project_source_files_unchanged": true,
+  "QA_files": [
+    {
+      "path": "prepare_cases.py",
+      "size_bytes": 7189,
+      "sha256": "2bba82ea92ec4630debde67c42d35127b833dd68434b6f83cf539e887b9fb3d7",
+      "unchanged": true
+    },
+    {
+      "path": "run_invariant_qa.py",
+      "size_bytes": 9085,
+      "sha256": "b1d5711d776e1a0f49f9a4dc8573bd24dd2e68faea9754eb10d4896fe2365972",
+      "unchanged": true
+    },
+    {
+      "path": "FIXED_CASES.jsonl",
+      "size_bytes": 2627686,
+      "sha256": "52c41901ec901f01ad9e4715fcf60cb2bba3fa3435bfe52a07710b8f8dcd39a7",
+      "unchanged": true
+    },
+    {
+      "path": "FIXED_PROTOCOL.json",
+      "size_bytes": 2413,
+      "sha256": "bcb3fbf628f238f528de12b7e77b8e65dd82c66c889617154f795e675f681e1e",
+      "unchanged": true
+    },
+    {
+      "path": "INVARIANT_PROOF.md",
+      "size_bytes": 8764,
+      "sha256": "42186d912628048df86813cbbcf44e0e3f628e7f570fc500802d56125b70258d",
+      "unchanged": true
+    }
+  ],
+  "source_files": [
+    {
+      "path": "checker/verify_certificate.py",
+      "sha256": "aa3d0e19b35999a5a7b76f553bec64579215d90b2f5ea6377eb8cab92140fb85",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/__init__.py",
+      "sha256": "5e1c7cb15a01871cae55dbec7315e642cd5e442d6993eece16cb075c3fde2cce",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/canonical.py",
+      "sha256": "8b318bb86fb440b5a42fb07bfe2d54f89841f13cced3eec934be193365b30204",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/cli_generate.py",
+      "sha256": "2f29e177ceabcdf9132b0834abab9fa2304b07eea4351d1597bef8357c25364b",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/exact.py",
+      "sha256": "6f4b0a68c3ada44bcc6668788a7ce8b65071a320327e240c5f80525018f48b2b",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/generator.py",
+      "sha256": "3a19829465e081a7c7d79120200b31f156357bac19f931a3908972f32dd65c98",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/instance.py",
+      "sha256": "b04d2731be766fa463997243e819c98ce946b76ed5937280f6577722a54c08eb",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/oracles.py",
+      "sha256": "f796349e5492aae893f315b2a8fe7ddcac924b15e4cf8da05b0b4e278ffa4696",
+      "unchanged": true
+    },
+    {
+      "path": "src/pareto_support_proofs/study_instances.py",
+      "sha256": "0f6697be89712cca279767c31491bf45a66c72d4dac66d9949524ccb055715f4",
+      "unchanged": true
+    }
+  ],
+  "observed_counts": {
+    "cases": 3703,
+    "scalar_queries": 18515,
+    "independent_path_and_optimum_checks": 18515,
+    "independent_P1_potential_checks": 18515,
+    "generator_cases": 93,
+    "generator_supported": 75,
+    "generator_unsupported": 18,
+    "matching_P1_certificates": 93,
+    "boundary_weight_queries": 7406,
+    "maximum_simple_paths": 34,
+    "failures": []
+  },
+  "historical_sources_modified_by_subtask": false,
+  "successor_sources_modified_by_subtask": false,
+  "human_independent_verification_claimed": false,
+  "remaining_experimental_processes": 0
+}

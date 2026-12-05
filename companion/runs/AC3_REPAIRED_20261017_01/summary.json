@@ -1,0 +1,70 @@
+{
+  "biobjective_constructions": 24,
+  "bound_checks": 102,
+  "boundary_all_pass": true,
+  "boundary_checks": 18,
+  "chain_constructions": 63,
+  "correctness_agreements": 190,
+  "correctness_classes": {
+    "DOM": 73,
+    "S+": 100,
+    "UNS": 17
+  },
+  "correctness_completed": 190,
+  "correctness_negative": 89,
+  "correctness_trust": {
+    "P1_FULLY_CHECKABLE": 178,
+    "P2_TRUSTED_ORACLE": 12
+  },
+  "direct_manuscript_tightness_subsets": 494,
+  "direct_software_tightness_subsets": 494,
+  "elapsed_wall_seconds": 120.04376684599993,
+  "engine_version": "0.6.2",
+  "failures": 0,
+  "grid_misses": 9,
+  "grid_tests": 9,
+  "limitations": [
+    "single managed Linux environment; no second-machine replication",
+    "not a formal proof of software",
+    "historical runner v061 remains unrecovered",
+    "unchanged v061 schema; legacy user/context incompatibility retained and diagnosed",
+    "timing descriptive only, inherited generator-then-checker order; only three affected shortest-path cases measured",
+    "new outputs do not repair historical provenance or constitute independent external preregistration"
+  ],
+  "matching_replay": {
+    "VALIDATED_NOT_FULLY_VERIFIED": 12,
+    "VERIFIED": 213
+  },
+  "mutation_layers": {
+    "arithmetic_or_proof_consistency": 10,
+    "format_or_model_binding": 3,
+    "integrity_or_binding": 6,
+    "objective_reevaluation": 5
+  },
+  "mutation_rejections": 24,
+  "mutations": 24,
+  "negative_independent": 102,
+  "resource_usage": {
+    "max_rss_KiB_linux": 38660,
+    "self_system_s": 0.6098009999999999,
+    "self_user_s": 62.943431
+  },
+  "run_id": "AC3_REPAIRED_20261017_01",
+  "scaling_completed": 27,
+  "source_files": 2081,
+  "source_unchanged": true,
+  "status": "PASS_WITH_DECLARED_LIMITATIONS",
+  "timing_batch_id": "OPTL_AC3_REPAIRED_SHORTEST_20261017_01",
+  "timing_case_ids": [
+    "timing_shortest_L400_p3_supportable",
+    "timing_shortest_L400_p3_unsupported",
+    "timing_shortest_L400_p4_unsupported"
+  ],
+  "timing_measured": 90,
+  "timing_ratios": [
+    0.9686790448501058,
+    1.9204780110904478,
+    2.4104361297450816
+  ],
+  "timing_warmups": 9
+}

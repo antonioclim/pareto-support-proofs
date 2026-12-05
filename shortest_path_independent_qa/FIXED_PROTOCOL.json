@@ -1,0 +1,140 @@
+{
+  "phase": "AC3",
+  "purpose": "Independent exact shortest-path oracle invariant QA; no benchmark timing",
+  "native_execution_requires": "Matching recorded oracles.py SHA-256 and a fixed input manifest",
+  "independent_reference": "Own complete enumeration of simple edge paths and own objective transformations; no project imports during preparation",
+  "exhaustive_domain": {
+    "nodes": [
+      "s",
+      "a",
+      "t"
+    ],
+    "ordered_arcs": [
+      [
+        "s",
+        "a"
+      ],
+      [
+        "s",
+        "t"
+      ],
+      [
+        "a",
+        "s"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "t",
+        "s"
+      ],
+      [
+        "t",
+        "a"
+      ]
+    ],
+    "arc_states": [
+      "absent",
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "total_structures": 4096,
+    "infeasible_structures_skipped": 448
+  },
+  "fixed_seeds": [
+    7311,
+    7312,
+    7313,
+    7314,
+    7315,
+    7316,
+    7317,
+    7318,
+    7319,
+    7320,
+    7321,
+    7322,
+    7323,
+    7324,
+    7325,
+    7326,
+    7327,
+    7328,
+    7329,
+    7330,
+    7331,
+    7332,
+    7333,
+    7334,
+    7335,
+    7336,
+    7337,
+    7338,
+    7339,
+    7340,
+    7341,
+    7342,
+    7343,
+    7344,
+    7345,
+    7346,
+    7347,
+    7348,
+    7349,
+    7350,
+    7351,
+    7352,
+    7353,
+    7354,
+    7355,
+    7356,
+    7357,
+    7358
+  ],
+  "named_fixtures": 7,
+  "weights": [
+    [
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "1"
+    ],
+    [
+      "1/2",
+      "1/2"
+    ],
+    [
+      "1/3",
+      "2/3"
+    ],
+    [
+      "2/3",
+      "1/3"
+    ]
+  ],
+  "candidate_rule": "Lexicographically largest simple edge-ID path; selected before native source execution",
+  "generator_subset_rule": "All named and seeded cases; exhaustive graph code divisible by97",
+  "checks": [
+    "native scalar value equals minimum over independently enumerated simple paths",
+    "native returned edge path is feasible and simple by own evaluator",
+    "native P1 potentials independently checked on every scalar query",
+    "selected native generator classifications compared with exact complete-image bi-objective lower envelope",
+    "selected certificates accepted by matching checker and own negative arithmetic/positive scalar proof"
+  ],
+  "case_count": 3703,
+  "generator_case_count": 93
+}

@@ -1,0 +1,211 @@
+{
+  "validation": "Exact coefficient growth with a nondominated finite outcome set",
+  "generated_utc": "2026-12-04T19:59:44+00:00",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "optimisation_level": 0,
+    "dependencies": "Python standard library only"
+  },
+  "source_sha256": "2d96eee32063054200dd46ccdd43cd026c93c30f6e2f6700b05fe8c12b65e065",
+  "construction_cases": 250,
+  "construction_domain": {
+    "p": [
+      3,
+      12
+    ],
+    "B": [
+      1,
+      25
+    ]
+  },
+  "exhaustive_minimum_cases": [
+    {
+      "p": 3,
+      "B": 1,
+      "maximum_mass_checked": 9,
+      "vectors_checked": 220,
+      "combinatorial_count": 220,
+      "minimum_mass": 9,
+      "minimisers": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "p": 3,
+      "B": 2,
+      "maximum_mass_checked": 18,
+      "vectors_checked": 1330,
+      "combinatorial_count": 1330,
+      "minimum_mass": 18,
+      "minimisers": [
+        [
+          2,
+          5,
+          11
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "p": 3,
+      "B": 3,
+      "maximum_mass_checked": 31,
+      "vectors_checked": 5984,
+      "combinatorial_count": 5984,
+      "minimum_mass": 31,
+      "minimisers": [
+        [
+          2,
+          7,
+          22
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "p": 3,
+      "B": 4,
+      "maximum_mass_checked": 48,
+      "vectors_checked": 20825,
+      "combinatorial_count": 20825,
+      "minimum_mass": 48,
+      "minimisers": [
+        [
+          2,
+          9,
+          37
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "p": 4,
+      "B": 1,
+      "maximum_mass_checked": 14,
+      "vectors_checked": 3060,
+      "combinatorial_count": 3060,
+      "minimum_mass": 14,
+      "minimisers": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "p": 4,
+      "B": 2,
+      "maximum_mass_checked": 41,
+      "vectors_checked": 148995,
+      "combinatorial_count": 148995,
+      "minimum_mass": 41,
+      "minimisers": [
+        [
+          2,
+          5,
+          11,
+          23
+        ]
+      ],
+      "passed": true
+    }
+  ],
+  "exhaustive_vectors_checked": 180414,
+  "negative_controls": [
+    {
+      "case": "dimension_two",
+      "rejected": true,
+      "error": "p must be an integer at least 3"
+    },
+    {
+      "case": "bound_zero",
+      "rejected": true,
+      "error": "bound must be an integer at least 1"
+    },
+    {
+      "case": "noninteger_bound",
+      "rejected": true,
+      "error": "bound must be an integer at least 1"
+    },
+    {
+      "case": "boolean_dimension",
+      "rejected": true,
+      "error": "p must be an integer at least 3"
+    },
+    {
+      "case": "boolean_bound",
+      "rejected": true,
+      "error": "bound must be an integer at least 1"
+    },
+    {
+      "case": "last_row_coefficient_minus_one_changed_to_zero",
+      "rejected": true,
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "case": "first_coefficient_changed_to_zero",
+      "rejected": true,
+      "coordinate_sums": [
+        -5,
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "case": "last_positive_column_entry_removed",
+      "efficiency_claim_rejected": true
+    }
+  ],
+  "adverse_biobjective_case": {
+    "maximum_mass_checked": 5,
+    "vectors_checked": 21,
+    "combinatorial_count": 21,
+    "minimum_mass": 5,
+    "minimisers": [
+      [
+        2,
+        3
+      ]
+    ],
+    "difference_matrix": [
+      [
+        2,
+        -2
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "B": 2,
+    "zero_is_pareto_efficient": true,
+    "rejected_conjectured_universal_bound": 4,
+    "finding": "The claim A <= 4B-4 for every B >= 2 is false"
+  },
+  "elapsed_seconds": 0.8482397689986101,
+  "status": "PASS",
+  "interpretation": "Finite exact-integer validation supplements the written proof; it is not formal verification or independent-machine replication.",
+  "limits": [
+    "Exhaustive mass searches cover only the six explicitly listed small cases",
+    "The general minimum and efficiency claims rely on the written proof",
+    "The bit-length lower bound concerns explicit binary coefficient lists, not compressed descriptions, decision-encoding costs or the p-squared log-p term",
+    "The bi-objective adverse case refutes a conjecture; it does not prove a universal optimum",
+    "No original experimental record or timing has been altered"
+  ]
+}

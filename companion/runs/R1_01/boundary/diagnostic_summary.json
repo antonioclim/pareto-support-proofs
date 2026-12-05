@@ -1,0 +1,1787 @@
+{
+  "all_pass": true,
+  "biobjective": [
+    {
+      "B": 2,
+      "a": 1,
+      "all_smaller_positive_pairs_excluded": 3,
+      "b": 3,
+      "mass": 4
+    },
+    {
+      "B": 3,
+      "a": 3,
+      "all_smaller_positive_pairs_excluded": 21,
+      "b": 5,
+      "mass": 8
+    },
+    {
+      "B": 4,
+      "a": 5,
+      "all_smaller_positive_pairs_excluded": 55,
+      "b": 7,
+      "mass": 12
+    },
+    {
+      "B": 5,
+      "a": 7,
+      "all_smaller_positive_pairs_excluded": 105,
+      "b": 9,
+      "mass": 16
+    },
+    {
+      "B": 6,
+      "a": 9,
+      "all_smaller_positive_pairs_excluded": 171,
+      "b": 11,
+      "mass": 20
+    },
+    {
+      "B": 7,
+      "a": 11,
+      "all_smaller_positive_pairs_excluded": 253,
+      "b": 13,
+      "mass": 24
+    },
+    {
+      "B": 8,
+      "a": 13,
+      "all_smaller_positive_pairs_excluded": 351,
+      "b": 15,
+      "mass": 28
+    },
+    {
+      "B": 9,
+      "a": 15,
+      "all_smaller_positive_pairs_excluded": 465,
+      "b": 17,
+      "mass": 32
+    },
+    {
+      "B": 10,
+      "a": 17,
+      "all_smaller_positive_pairs_excluded": 595,
+      "b": 19,
+      "mass": 36
+    },
+    {
+      "B": 11,
+      "a": 19,
+      "all_smaller_positive_pairs_excluded": 741,
+      "b": 21,
+      "mass": 40
+    },
+    {
+      "B": 12,
+      "a": 21,
+      "all_smaller_positive_pairs_excluded": 903,
+      "b": 23,
+      "mass": 44
+    },
+    {
+      "B": 13,
+      "a": 23,
+      "all_smaller_positive_pairs_excluded": 1081,
+      "b": 25,
+      "mass": 48
+    },
+    {
+      "B": 14,
+      "a": 25,
+      "all_smaller_positive_pairs_excluded": 1275,
+      "b": 27,
+      "mass": 52
+    },
+    {
+      "B": 15,
+      "a": 27,
+      "all_smaller_positive_pairs_excluded": 1485,
+      "b": 29,
+      "mass": 56
+    },
+    {
+      "B": 16,
+      "a": 29,
+      "all_smaller_positive_pairs_excluded": 1711,
+      "b": 31,
+      "mass": 60
+    },
+    {
+      "B": 17,
+      "a": 31,
+      "all_smaller_positive_pairs_excluded": 1953,
+      "b": 33,
+      "mass": 64
+    },
+    {
+      "B": 18,
+      "a": 33,
+      "all_smaller_positive_pairs_excluded": 2211,
+      "b": 35,
+      "mass": 68
+    },
+    {
+      "B": 19,
+      "a": 35,
+      "all_smaller_positive_pairs_excluded": 2485,
+      "b": 37,
+      "mass": 72
+    },
+    {
+      "B": 20,
+      "a": 37,
+      "all_smaller_positive_pairs_excluded": 2775,
+      "b": 39,
+      "mass": 76
+    },
+    {
+      "B": 21,
+      "a": 39,
+      "all_smaller_positive_pairs_excluded": 3081,
+      "b": 41,
+      "mass": 80
+    },
+    {
+      "B": 22,
+      "a": 41,
+      "all_smaller_positive_pairs_excluded": 3403,
+      "b": 43,
+      "mass": 84
+    },
+    {
+      "B": 23,
+      "a": 43,
+      "all_smaller_positive_pairs_excluded": 3741,
+      "b": 45,
+      "mass": 88
+    },
+    {
+      "B": 24,
+      "a": 45,
+      "all_smaller_positive_pairs_excluded": 4095,
+      "b": 47,
+      "mass": 92
+    },
+    {
+      "B": 25,
+      "a": 47,
+      "all_smaller_positive_pairs_excluded": 4465,
+      "b": 49,
+      "mass": 96
+    }
+  ],
+  "boundary_checks": [
+    {
+      "details": {
+        "claim": "positive_weight_supportable",
+        "ground_class": "S+",
+        "independent_negative": null,
+        "weights": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      "layer": "mathematical_and_matching_format",
+      "name": "no_alternative",
+      "pass": true
+    },
+    {
+      "details": {
+        "claim": "positive_weight_supportable",
+        "ground_class": "S+",
+        "independent_negative": null,
+        "weights": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      "layer": "mathematical_and_matching_format",
+      "name": "duplicate_candidate_outcomes",
+      "pass": true
+    },
+    {
+      "details": {
+        "claim": "nonnegative_weight_supportable",
+        "ground_class": "DOM",
+        "independent_negative": null,
+        "weights": [
+          "0/1",
+          "1/1"
+        ]
+      },
+      "layer": "mathematical_and_matching_format",
+      "name": "zero_weight_dominated_candidate",
+      "pass": true
+    },
+    {
+      "details": {
+        "claim": "nonnegative_weight_supportable",
+        "ground_class": "S0",
+        "independent_negative": null,
+        "weights": [
+          "0/1",
+          "0/1",
+          "1/1"
+        ]
+      },
+      "layer": "mathematical_and_matching_format",
+      "name": "zero_margin_nondominated",
+      "pass": true
+    },
+    {
+      "details": {
+        "claim": "nonnegative_weight_unsupported",
+        "ground_class": "DOM",
+        "independent_negative": {
+          "coefficient_gcd": 1,
+          "coefficient_mass": 1,
+          "coordinate_sums": [
+            -1,
+            -1
+          ],
+          "mass_within_selected_B_existence_bound": true,
+          "note": "Bound flags are descriptive. They do not determine mathematical acceptance.",
+          "p": 2,
+          "primitive": true,
+          "scope": "negative feasibility/objectives/integer inequality only; not envelope, authenticity or positive proof",
+          "selected_difference_bound": 1,
+          "sparse": true,
+          "status": "ARITHMETIC_CONFIRMED",
+          "strict_margin": "1/1",
+          "support_size": 1
+        },
+        "weights": null
+      },
+      "layer": "mathematical_and_matching_format",
+      "name": "strict_domination_one_atom",
+      "pass": true
+    },
+    {
+      "details": {
+        "claim": "positive_weight_supportable",
+        "ground_class": "S+",
+        "independent_negative": null,
+        "weights": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      "layer": "mathematical_and_matching_format",
+      "name": "worked_supportable",
+      "pass": true
+    },
+    {
+      "details": {
+        "claim": "nonnegative_weight_unsupported",
+        "ground_class": "UNS",
+        "independent_negative": {
+          "coefficient_gcd": 1,
+          "coefficient_mass": 2,
+          "coordinate_sums": [
+            -2,
+            -2
+          ],
+          "mass_within_selected_B_existence_bound": true,
+          "note": "Bound flags are descriptive. They do not determine mathematical acceptance.",
+          "p": 2,
+          "primitive": true,
+          "scope": "negative feasibility/objectives/integer inequality only; not envelope, authenticity or positive proof",
+          "selected_difference_bound": 6,
+          "sparse": true,
+          "status": "ARITHMETIC_CONFIRMED",
+          "strict_margin": "1/1",
+          "support_size": 2
+        },
+        "weights": null
+      },
+      "layer": "mathematical_and_matching_format",
+      "name": "worked_unsupported",
+      "pass": true
+    },
+    {
+      "details": {
+        "claim": "nonnegative_weight_unsupported",
+        "ground_class": "UNS",
+        "independent_negative": {
+          "coefficient_gcd": 1,
+          "coefficient_mass": 25,
+          "coordinate_sums": [
+            -60,
+            -60
+          ],
+          "mass_within_selected_B_existence_bound": true,
+          "note": "Bound flags are descriptive. They do not determine mathematical acceptance.",
+          "p": 2,
+          "primitive": true,
+          "scope": "negative feasibility/objectives/integer inequality only; not envelope, authenticity or positive proof",
+          "selected_difference_bound": 18,
+          "sparse": true,
+          "status": "ARITHMETIC_CONFIRMED",
+          "strict_margin": "12/5",
+          "support_size": 2
+        },
+        "weights": null
+      },
+      "layer": "feasibility_objective",
+      "name": "objective_transform_min_max_scaling_offsets",
+      "pass": true
+    },
+    {
+      "details": {
+        "expected_rejection": "infeasible explicit decision"
+      },
+      "layer": "feasibility",
+      "name": "candidate_feasibility",
+      "pass": true
+    },
+    {
+      "details": {
+        "basic_values": [
+          "1",
+          "2",
+          "0"
+        ],
+        "basis": [
+          [
+            -2,
+            1,
+            1
+          ],
+          [
+            -2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "sigma": "-2/1",
+        "zero_basic_slack": true
+      },
+      "layer": "exact_linear_algebra",
+      "name": "degenerate_optimal_basis",
+      "pass": true
+    },
+    {
+      "details": {
+        "historical_format_rejection": "NEGATIVE_NOT_PRIMITIVE",
+        "mathematics": "valid",
+        "normalised": "VERIFIED"
+      },
+      "layer": "format_vs_mathematics",
+      "name": "gcd_normalisation",
+      "pass": true
+    },
+    {
+      "details": {
+        "historical_format_rejection": "NEGATIVE_SUPPORT_SIZE",
+        "mathematics": "valid"
+      },
+      "layer": "format_vs_mathematics",
+      "name": "nonsparse_valid_combination",
+      "pass": true
+    },
+    {
+      "details": {
+        "H2_B2": 8,
+        "mass": 201,
+        "meaning": "Existence of a small certificate does not bound every valid certificate.",
+        "valid_and_accepted": true
+      },
+      "layer": "existence_vs_output",
+      "name": "valid_primitive_nonminimal_mass",
+      "pass": true
+    },
+    {
+      "details": {
+        "cases": [
+          {
+            "coordinate_average": "-1/50",
+            "delta": "49/100",
+            "strict": true
+          },
+          {
+            "coordinate_average": "0",
+            "delta": "1/2",
+            "strict": false
+          }
+        ],
+        "eta": "1/1",
+        "feasibility": "fixed",
+        "integral_minus_one_not_claimed_after_real_perturbation": true,
+        "threshold": "1/2"
+      },
+      "layer": "exact_rational",
+      "name": "real_perturbation_below_and_at_threshold",
+      "pass": true
+    },
+    {
+      "details": {
+        "duplicate": "JSON_DUPLICATE_MEMBER",
+        "floating": "CANONICALISATION",
+        "nonfinite": "JSON_NONFINITE_NUMBER"
+      },
+      "layer": "parser_or_canonicalisation",
+      "name": "malformed_JSON",
+      "pass": true
+    },
+    {
+      "details": {
+        "error": "CERTIFICATE_VERSION",
+        "rejected": true
+      },
+      "layer": "format",
+      "name": "unknown_schema",
+      "pass": true
+    },
+    {
+      "details": [
+        {
+          "mutation": "outcome",
+          "reason": "atom outcome mismatch",
+          "rejected": true
+        },
+        {
+          "mutation": "coefficient",
+          "reason": "nonpositive coefficient",
+          "rejected": true
+        },
+        {
+          "mutation": "sum",
+          "reason": "stored sums mismatch",
+          "rejected": true
+        },
+        {
+          "mutation": "candidate",
+          "reason": "explicit decision not feasible",
+          "rejected": true
+        }
+      ],
+      "layer": "independent_arithmetic",
+      "name": "independent_verifier_rejects_forged_math",
+      "pass": true
+    },
+    {
+      "details": {
+        "observations": [
+          {
+            "accepted": true,
+            "code": "VERIFIED",
+            "combination": "060_on_060"
+          },
+          {
+            "accepted": true,
+            "code": "VERIFIED",
+            "combination": "061_on_061"
+          },
+          {
+            "accepted": false,
+            "code": "UNKNOWN_FIELD",
+            "combination": "060_on_061"
+          },
+          {
+            "accepted": false,
+            "code": "UNKNOWN_FIELD",
+            "combination": "061_on_060"
+          }
+        ],
+        "scope": "one actual historical case per version; not full legacy corpus replay"
+      },
+      "layer": "versioned_format",
+      "name": "historical_user_context_compatibility",
+      "pass": true
+    }
+  ],
+  "chain": [
+    {
+      "B": 2,
+      "coefficients": [
+        1,
+        3
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 4,
+      "p": 2
+    },
+    {
+      "B": 3,
+      "coefficients": [
+        1,
+        4
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 5,
+      "p": 2
+    },
+    {
+      "B": 4,
+      "coefficients": [
+        1,
+        5
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 6,
+      "p": 2
+    },
+    {
+      "B": 5,
+      "coefficients": [
+        1,
+        6
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 7,
+      "p": 2
+    },
+    {
+      "B": 6,
+      "coefficients": [
+        1,
+        7
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 8,
+      "p": 2
+    },
+    {
+      "B": 7,
+      "coefficients": [
+        1,
+        8
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 9,
+      "p": 2
+    },
+    {
+      "B": 8,
+      "coefficients": [
+        1,
+        9
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 10,
+      "p": 2
+    },
+    {
+      "B": 9,
+      "coefficients": [
+        1,
+        10
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 11,
+      "p": 2
+    },
+    {
+      "B": 10,
+      "coefficients": [
+        1,
+        11
+      ],
+      "coordinate_sums": [
+        -1,
+        -1
+      ],
+      "mass": 12,
+      "p": 2
+    },
+    {
+      "B": 2,
+      "coefficients": [
+        1,
+        3,
+        7
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 11,
+      "p": 3
+    },
+    {
+      "B": 3,
+      "coefficients": [
+        1,
+        4,
+        13
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 18,
+      "p": 3
+    },
+    {
+      "B": 4,
+      "coefficients": [
+        1,
+        5,
+        21
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 27,
+      "p": 3
+    },
+    {
+      "B": 5,
+      "coefficients": [
+        1,
+        6,
+        31
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 38,
+      "p": 3
+    },
+    {
+      "B": 6,
+      "coefficients": [
+        1,
+        7,
+        43
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 51,
+      "p": 3
+    },
+    {
+      "B": 7,
+      "coefficients": [
+        1,
+        8,
+        57
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 66,
+      "p": 3
+    },
+    {
+      "B": 8,
+      "coefficients": [
+        1,
+        9,
+        73
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 83,
+      "p": 3
+    },
+    {
+      "B": 9,
+      "coefficients": [
+        1,
+        10,
+        91
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 102,
+      "p": 3
+    },
+    {
+      "B": 10,
+      "coefficients": [
+        1,
+        11,
+        111
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 123,
+      "p": 3
+    },
+    {
+      "B": 2,
+      "coefficients": [
+        1,
+        3,
+        7,
+        15
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 26,
+      "p": 4
+    },
+    {
+      "B": 3,
+      "coefficients": [
+        1,
+        4,
+        13,
+        40
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 58,
+      "p": 4
+    },
+    {
+      "B": 4,
+      "coefficients": [
+        1,
+        5,
+        21,
+        85
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 112,
+      "p": 4
+    },
+    {
+      "B": 5,
+      "coefficients": [
+        1,
+        6,
+        31,
+        156
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 194,
+      "p": 4
+    },
+    {
+      "B": 6,
+      "coefficients": [
+        1,
+        7,
+        43,
+        259
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 310,
+      "p": 4
+    },
+    {
+      "B": 7,
+      "coefficients": [
+        1,
+        8,
+        57,
+        400
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 466,
+      "p": 4
+    },
+    {
+      "B": 8,
+      "coefficients": [
+        1,
+        9,
+        73,
+        585
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 668,
+      "p": 4
+    },
+    {
+      "B": 9,
+      "coefficients": [
+        1,
+        10,
+        91,
+        820
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 922,
+      "p": 4
+    },
+    {
+      "B": 10,
+      "coefficients": [
+        1,
+        11,
+        111,
+        1111
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 1234,
+      "p": 4
+    },
+    {
+      "B": 2,
+      "coefficients": [
+        1,
+        3,
+        7,
+        15,
+        31
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 57,
+      "p": 5
+    },
+    {
+      "B": 3,
+      "coefficients": [
+        1,
+        4,
+        13,
+        40,
+        121
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 179,
+      "p": 5
+    },
+    {
+      "B": 4,
+      "coefficients": [
+        1,
+        5,
+        21,
+        85,
+        341
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 453,
+      "p": 5
+    },
+    {
+      "B": 5,
+      "coefficients": [
+        1,
+        6,
+        31,
+        156,
+        781
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 975,
+      "p": 5
+    },
+    {
+      "B": 6,
+      "coefficients": [
+        1,
+        7,
+        43,
+        259,
+        1555
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 1865,
+      "p": 5
+    },
+    {
+      "B": 7,
+      "coefficients": [
+        1,
+        8,
+        57,
+        400,
+        2801
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 3267,
+      "p": 5
+    },
+    {
+      "B": 8,
+      "coefficients": [
+        1,
+        9,
+        73,
+        585,
+        4681
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 5349,
+      "p": 5
+    },
+    {
+      "B": 9,
+      "coefficients": [
+        1,
+        10,
+        91,
+        820,
+        7381
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 8303,
+      "p": 5
+    },
+    {
+      "B": 10,
+      "coefficients": [
+        1,
+        11,
+        111,
+        1111,
+        11111
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 12345,
+      "p": 5
+    },
+    {
+      "B": 2,
+      "coefficients": [
+        1,
+        3,
+        7,
+        15,
+        31,
+        63
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 120,
+      "p": 6
+    },
+    {
+      "B": 3,
+      "coefficients": [
+        1,
+        4,
+        13,
+        40,
+        121,
+        364
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 543,
+      "p": 6
+    },
+    {
+      "B": 4,
+      "coefficients": [
+        1,
+        5,
+        21,
+        85,
+        341,
+        1365
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 1818,
+      "p": 6
+    },
+    {
+      "B": 5,
+      "coefficients": [
+        1,
+        6,
+        31,
+        156,
+        781,
+        3906
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 4881,
+      "p": 6
+    },
+    {
+      "B": 6,
+      "coefficients": [
+        1,
+        7,
+        43,
+        259,
+        1555,
+        9331
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 11196,
+      "p": 6
+    },
+    {
+      "B": 7,
+      "coefficients": [
+        1,
+        8,
+        57,
+        400,
+        2801,
+        19608
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 22875,
+      "p": 6
+    },
+    {
+      "B": 8,
+      "coefficients": [
+        1,
+        9,
+        73,
+        585,
+        4681,
+        37449
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 42798,
+      "p": 6
+    },
+    {
+      "B": 9,
+      "coefficients": [
+        1,
+        10,
+        91,
+        820,
+        7381,
+        66430
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 74733,
+      "p": 6
+    },
+    {
+      "B": 10,
+      "coefficients": [
+        1,
+        11,
+        111,
+        1111,
+        11111,
+        111111
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 123456,
+      "p": 6
+    },
+    {
+      "B": 2,
+      "coefficients": [
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 247,
+      "p": 7
+    },
+    {
+      "B": 3,
+      "coefficients": [
+        1,
+        4,
+        13,
+        40,
+        121,
+        364,
+        1093
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 1636,
+      "p": 7
+    },
+    {
+      "B": 4,
+      "coefficients": [
+        1,
+        5,
+        21,
+        85,
+        341,
+        1365,
+        5461
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 7279,
+      "p": 7
+    },
+    {
+      "B": 5,
+      "coefficients": [
+        1,
+        6,
+        31,
+        156,
+        781,
+        3906,
+        19531
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 24412,
+      "p": 7
+    },
+    {
+      "B": 6,
+      "coefficients": [
+        1,
+        7,
+        43,
+        259,
+        1555,
+        9331,
+        55987
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 67183,
+      "p": 7
+    },
+    {
+      "B": 7,
+      "coefficients": [
+        1,
+        8,
+        57,
+        400,
+        2801,
+        19608,
+        137257
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 160132,
+      "p": 7
+    },
+    {
+      "B": 8,
+      "coefficients": [
+        1,
+        9,
+        73,
+        585,
+        4681,
+        37449,
+        299593
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 342391,
+      "p": 7
+    },
+    {
+      "B": 9,
+      "coefficients": [
+        1,
+        10,
+        91,
+        820,
+        7381,
+        66430,
+        597871
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 672604,
+      "p": 7
+    },
+    {
+      "B": 10,
+      "coefficients": [
+        1,
+        11,
+        111,
+        1111,
+        11111,
+        111111,
+        1111111
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 1234567,
+      "p": 7
+    },
+    {
+      "B": 2,
+      "coefficients": [
+        1,
+        3,
+        7,
+        15,
+        31,
+        63,
+        127,
+        255
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 502,
+      "p": 8
+    },
+    {
+      "B": 3,
+      "coefficients": [
+        1,
+        4,
+        13,
+        40,
+        121,
+        364,
+        1093,
+        3280
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 4916,
+      "p": 8
+    },
+    {
+      "B": 4,
+      "coefficients": [
+        1,
+        5,
+        21,
+        85,
+        341,
+        1365,
+        5461,
+        21845
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 29124,
+      "p": 8
+    },
+    {
+      "B": 5,
+      "coefficients": [
+        1,
+        6,
+        31,
+        156,
+        781,
+        3906,
+        19531,
+        97656
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 122068,
+      "p": 8
+    },
+    {
+      "B": 6,
+      "coefficients": [
+        1,
+        7,
+        43,
+        259,
+        1555,
+        9331,
+        55987,
+        335923
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 403106,
+      "p": 8
+    },
+    {
+      "B": 7,
+      "coefficients": [
+        1,
+        8,
+        57,
+        400,
+        2801,
+        19608,
+        137257,
+        960800
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 1120932,
+      "p": 8
+    },
+    {
+      "B": 8,
+      "coefficients": [
+        1,
+        9,
+        73,
+        585,
+        4681,
+        37449,
+        299593,
+        2396745
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 2739136,
+      "p": 8
+    },
+    {
+      "B": 9,
+      "coefficients": [
+        1,
+        10,
+        91,
+        820,
+        7381,
+        66430,
+        597871,
+        5380840
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 6053444,
+      "p": 8
+    },
+    {
+      "B": 10,
+      "coefficients": [
+        1,
+        11,
+        111,
+        1111,
+        11111,
+        111111,
+        1111111,
+        11111111
+      ],
+      "coordinate_sums": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "mass": 12345678,
+      "p": 8
+    }
+  ],
+  "generated_boundary_ids": [
+    "no_alternative",
+    "duplicate_candidate_outcomes",
+    "zero_weight_dominated_candidate",
+    "zero_margin_nondominated",
+    "strict_domination_one_atom",
+    "worked_supportable",
+    "worked_unsupported",
+    "transformed"
+  ],
+  "manuscript_sharpness_family": [
+    {
+      "p": 2,
+      "proper_subsets_blocked": 2,
+      "uniform_sum": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "p": 3,
+      "proper_subsets_blocked": 6,
+      "uniform_sum": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "p": 4,
+      "proper_subsets_blocked": 14,
+      "uniform_sum": [
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "p": 5,
+      "proper_subsets_blocked": 30,
+      "uniform_sum": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "p": 6,
+      "proper_subsets_blocked": 62,
+      "uniform_sum": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "p": 7,
+      "proper_subsets_blocked": 126,
+      "uniform_sum": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "p": 8,
+      "proper_subsets_blocked": 254,
+      "uniform_sum": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    }
+  ],
+  "scope": "Boundary diagnostics and exact finite checks of proved constructions; not new prevalence data."
+}

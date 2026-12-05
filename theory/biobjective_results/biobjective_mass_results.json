@@ -1,0 +1,368 @@
+{
+  "validation": "Exact worst-case bi-objective certificate mass",
+  "generated_utc": "2026-12-04T19:59:43+00:00",
+  "source_sha256": "6c34883a0781787ad2c52144b9345b9edd8c14925c4378969cb64964a67823a2",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "optimisation_level": 0,
+    "dependencies": "Python standard library only"
+  },
+  "enumeration": "All a,d in {0,...,B}, b,c in {1,...,B}, with bc-ad>0, for every integer B from1 through12",
+  "total_crossing_pairs": 42324,
+  "bound_summaries": [
+    {
+      "B": 1,
+      "crossing_pairs": 3,
+      "efficient_candidate_pairs": 0,
+      "maximum_minimum_mass": 3,
+      "efficient_maximum_minimum_mass": null,
+      "claimed_extremal_mass": 3,
+      "attaining_example": {
+        "u": [
+          0,
+          -1
+        ],
+        "v": [
+          -1,
+          1
+        ],
+        "coefficients": [
+          2,
+          1
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 2,
+      "crossing_pairs": 25,
+      "efficient_candidate_pairs": 5,
+      "maximum_minimum_mass": 5,
+      "efficient_maximum_minimum_mass": 5,
+      "claimed_extremal_mass": 5,
+      "attaining_example": {
+        "u": [
+          1,
+          -1
+        ],
+        "v": [
+          -2,
+          1
+        ],
+        "coefficients": [
+          3,
+          2
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 3,
+      "crossing_pairs": 96,
+      "efficient_candidate_pairs": 33,
+      "maximum_minimum_mass": 8,
+      "efficient_maximum_minimum_mass": 8,
+      "claimed_extremal_mass": 8,
+      "attaining_example": {
+        "u": [
+          1,
+          -2
+        ],
+        "v": [
+          -2,
+          3
+        ],
+        "coefficients": [
+          5,
+          3
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 4,
+      "crossing_pairs": 256,
+      "efficient_candidate_pairs": 112,
+      "maximum_minimum_mass": 12,
+      "efficient_maximum_minimum_mass": 12,
+      "claimed_extremal_mass": 12,
+      "attaining_example": {
+        "u": [
+          2,
+          -3
+        ],
+        "v": [
+          -3,
+          4
+        ],
+        "coefficients": [
+          7,
+          5
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 5,
+      "crossing_pairs": 563,
+      "efficient_candidate_pairs": 288,
+      "maximum_minimum_mass": 16,
+      "efficient_maximum_minimum_mass": 16,
+      "claimed_extremal_mass": 16,
+      "attaining_example": {
+        "u": [
+          3,
+          -4
+        ],
+        "v": [
+          -4,
+          5
+        ],
+        "coefficients": [
+          9,
+          7
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 6,
+      "crossing_pairs": 1073,
+      "efficient_candidate_pairs": 605,
+      "maximum_minimum_mass": 20,
+      "efficient_maximum_minimum_mass": 20,
+      "claimed_extremal_mass": 20,
+      "attaining_example": {
+        "u": [
+          4,
+          -5
+        ],
+        "v": [
+          -5,
+          6
+        ],
+        "coefficients": [
+          11,
+          9
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 7,
+      "crossing_pairs": 1880,
+      "efficient_candidate_pairs": 1145,
+      "maximum_minimum_mass": 24,
+      "efficient_maximum_minimum_mass": 24,
+      "claimed_extremal_mass": 24,
+      "attaining_example": {
+        "u": [
+          5,
+          -6
+        ],
+        "v": [
+          -6,
+          7
+        ],
+        "coefficients": [
+          13,
+          11
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 8,
+      "crossing_pairs": 3056,
+      "efficient_candidate_pairs": 1968,
+      "maximum_minimum_mass": 28,
+      "efficient_maximum_minimum_mass": 28,
+      "claimed_extremal_mass": 28,
+      "attaining_example": {
+        "u": [
+          6,
+          -7
+        ],
+        "v": [
+          -7,
+          8
+        ],
+        "coefficients": [
+          15,
+          13
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 9,
+      "crossing_pairs": 4715,
+      "efficient_candidate_pairs": 3176,
+      "maximum_minimum_mass": 32,
+      "efficient_maximum_minimum_mass": 32,
+      "claimed_extremal_mass": 32,
+      "attaining_example": {
+        "u": [
+          7,
+          -8
+        ],
+        "v": [
+          -8,
+          9
+        ],
+        "coefficients": [
+          17,
+          15
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 10,
+      "crossing_pairs": 6961,
+      "efficient_candidate_pairs": 4861,
+      "maximum_minimum_mass": 36,
+      "efficient_maximum_minimum_mass": 36,
+      "claimed_extremal_mass": 36,
+      "attaining_example": {
+        "u": [
+          8,
+          -9
+        ],
+        "v": [
+          -9,
+          10
+        ],
+        "coefficients": [
+          19,
+          17
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 11,
+      "crossing_pairs": 9944,
+      "efficient_candidate_pairs": 7161,
+      "maximum_minimum_mass": 40,
+      "efficient_maximum_minimum_mass": 40,
+      "claimed_extremal_mass": 40,
+      "attaining_example": {
+        "u": [
+          9,
+          -10
+        ],
+        "v": [
+          -10,
+          11
+        ],
+        "coefficients": [
+          21,
+          19
+        ]
+      },
+      "passed": true
+    },
+    {
+      "B": 12,
+      "crossing_pairs": 13752,
+      "efficient_candidate_pairs": 10152,
+      "maximum_minimum_mass": 44,
+      "efficient_maximum_minimum_mass": 44,
+      "claimed_extremal_mass": 44,
+      "attaining_example": {
+        "u": [
+          10,
+          -11
+        ],
+        "v": [
+          -11,
+          12
+        ],
+        "coefficients": [
+          23,
+          21
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "case": "bound_zero",
+      "rejected": true,
+      "error": "Parameters are outside the crossing-pair domain"
+    },
+    {
+      "case": "zero_negative_magnitude",
+      "rejected": true,
+      "error": "Parameters are outside the crossing-pair domain"
+    },
+    {
+      "case": "zero_separation_determinant",
+      "rejected": true,
+      "error": "The pair has no strictly negative combination"
+    },
+    {
+      "case": "boolean_bound",
+      "rejected": true,
+      "error": "All parameters must be integers"
+    }
+  ],
+  "preserved_adverse_case": {
+    "u": [
+      2,
+      -2
+    ],
+    "v": [
+      -2,
+      1
+    ],
+    "B": 2,
+    "minimum_mass": 5,
+    "minimising_coefficients": [
+      2,
+      3
+    ],
+    "refuted_conjectured_bound_4B_minus_4": 4
+  },
+  "nonminimal_margin_witness": {
+    "u": [
+      3,
+      -3
+    ],
+    "v": [
+      -3,
+      2
+    ],
+    "B": 3,
+    "margin_maximising_coefficients": [
+      5,
+      6
+    ],
+    "margin_maximising_mass": 11,
+    "margin_maximising_coordinate_sums": [
+      -3,
+      -3
+    ],
+    "minimum_mass": 7,
+    "minimum_mass_coefficients": [
+      3,
+      4
+    ],
+    "minimum_mass_coordinate_sums": [
+      -3,
+      -1
+    ],
+    "interpretation": "Maximising the normalised separation margin does not minimise integer coefficient mass"
+  },
+  "elapsed_seconds": 0.132358872997429,
+  "status": "PASS",
+  "limits": [
+    "Finite integer enumeration; no conclusion of general validity follows from enumeration alone",
+    "The general result relies on the separate written proof and its reduction to a crossing pair",
+    "No claim of novelty or priority is tested",
+    "One managed environment, not independent-machine replication"
+  ]
+}

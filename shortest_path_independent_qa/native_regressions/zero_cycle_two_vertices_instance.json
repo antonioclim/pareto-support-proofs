@@ -1,0 +1,78 @@
+{
+  "format": "pareto-support-instance",
+  "objective_transform": [
+    {
+      "multiplier": "1",
+      "offset": "0",
+      "sense": "min"
+    },
+    {
+      "multiplier": "1",
+      "offset": "0",
+      "sense": "min"
+    }
+  ],
+  "problem": {
+    "edges": [
+      {
+        "costs": [
+          "0",
+          "0"
+        ],
+        "head": "a",
+        "id": "z1",
+        "tail": "s"
+      },
+      {
+        "costs": [
+          "0",
+          "0"
+        ],
+        "head": "b",
+        "id": "z2",
+        "tail": "s"
+      },
+      {
+        "costs": [
+          "0",
+          "0"
+        ],
+        "head": "b",
+        "id": "a1",
+        "tail": "a"
+      },
+      {
+        "costs": [
+          "0",
+          "0"
+        ],
+        "head": "a",
+        "id": "a2",
+        "tail": "b"
+      },
+      {
+        "costs": [
+          "1",
+          "1"
+        ],
+        "head": "t",
+        "id": "t1",
+        "tail": "a"
+      }
+    ],
+    "nodes": [
+      "s",
+      "a",
+      "b",
+      "t"
+    ],
+    "objective_constants": [
+      "0",
+      "0"
+    ],
+    "source": "s",
+    "target": "t",
+    "type": "shortest_path"
+  },
+  "schema_version": "1.0.0"
+}

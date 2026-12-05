@@ -1,6 +1,6 @@
-* text=auto eol=lf
+# Preserve exact scientific file bytes, including historical CSV line endings.
+* -text
 *.png binary
-*.eps binary
 *.pdf binary
+*.eps binary
 *.zip binary
-*.whl binary

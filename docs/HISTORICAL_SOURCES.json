@@ -1,0 +1,62 @@
+{
+  "description": "Historical scientific input identities derived from the retained source map. Archive-member paths identify original source locations, not runtime requirements.",
+  "original_map_sha256": "94fcbcc0e19c93520424620488e9df515e8ff7040acf5558549134f95d88da2e",
+  "files": [
+    {
+      "file": "historical_timing/v060_timing_raw.csv",
+      "source_archive": "v060_Letters.zip",
+      "archive_sha256": "5a0a238433e4469d4fabe03d65ee880a93f77bc6318c57282406e459cf5b05e7",
+      "entry": "v060_Letters/v2ZenodoPareto_Support_Proofs_v0.6.0/pareto-support-proofs-v0.6.0/results/raw/timing_repetitions.csv",
+      "sha256": "c6bb0d3b67aa58818165f31c8337160a5c3116997d827bf82326c5f6af8b6b45",
+      "source_archive_scope": "Author-preserved historical archive; source bytes identified by SHA-256; no new publication claimed."
+    },
+    {
+      "file": "historical_timing/v060_timing_summary.csv",
+      "source_archive": "v060_Letters.zip",
+      "archive_sha256": "5a0a238433e4469d4fabe03d65ee880a93f77bc6318c57282406e459cf5b05e7",
+      "entry": "v060_Letters/v2ZenodoPareto_Support_Proofs_v0.6.0/pareto-support-proofs-v0.6.0/results/processed/timing_summary.csv",
+      "sha256": "b30a9a040cfafbb756edd6a40d28c0b99c68db7772ae816c98fcb2a5955b3836",
+      "source_archive_scope": "Author-preserved historical archive; source bytes identified by SHA-256; no new publication claimed."
+    },
+    {
+      "file": "historical_timing/v060_environment.json",
+      "source_archive": "v060_Letters.zip",
+      "archive_sha256": "5a0a238433e4469d4fabe03d65ee880a93f77bc6318c57282406e459cf5b05e7",
+      "entry": "v060_Letters/v2ZenodoPareto_Support_Proofs_v0.6.0/pareto-support-proofs-v0.6.0/audit/environment.json",
+      "sha256": "0cde14230ecbc2c34e2adff4df2815f7393048b18d2c90ba962c16d6bff41527",
+      "source_archive_scope": "Author-preserved historical archive; source bytes identified by SHA-256; no new publication claimed."
+    },
+    {
+      "file": "historical_timing/v060_protocol.json",
+      "source_archive": "v060_Letters.zip",
+      "archive_sha256": "5a0a238433e4469d4fabe03d65ee880a93f77bc6318c57282406e459cf5b05e7",
+      "entry": "v060_Letters/v2ZenodoPareto_Support_Proofs_v0.6.0/pareto-support-proofs-v0.6.0/protocol/PHASE4_PREREGISTRATION.json",
+      "sha256": "76bd3e4cf91eef84be1eb54eee24f3c7fd4f6c7624df32754be4b51e62612725",
+      "source_archive_scope": "Author-preserved historical archive; source bytes identified by SHA-256; no new publication claimed."
+    },
+    {
+      "file": "historical_timing/v061_timing_raw.csv",
+      "source_archive": "Pareto_Support_Proofs_v0.6.1.zip",
+      "archive_sha256": "b0645eb9ac54233f9d97c6fca2dec79d2d53147d5fbac76644c1df3e616d72d9",
+      "entry": "results/raw/timing_repetitions.csv",
+      "sha256": "f541728e94ad5512ec3683cf48f04580fbf0620cba4a1a9188d5195f5e5607b2",
+      "source_archive_scope": "Author-preserved historical archive; source bytes identified by SHA-256; no new publication claimed."
+    },
+    {
+      "file": "historical_timing/v061_timing_summary.csv",
+      "source_archive": "Pareto_Support_Proofs_v0.6.1.zip",
+      "archive_sha256": "b0645eb9ac54233f9d97c6fca2dec79d2d53147d5fbac76644c1df3e616d72d9",
+      "entry": "results/processed/timing_summary.csv",
+      "sha256": "e26453ac3536bb2fb2dda9f9d96ea16c5e46a47be54e82b5117ddeb5d52c7057",
+      "source_archive_scope": "Author-preserved historical archive; source bytes identified by SHA-256; no new publication claimed."
+    },
+    {
+      "file": "historical_timing/v061_environment.json",
+      "source_archive": "Pareto_Support_Proofs_v0.6.1.zip",
+      "archive_sha256": "b0645eb9ac54233f9d97c6fca2dec79d2d53147d5fbac76644c1df3e616d72d9",
+      "entry": "validation/study_environment.json",
+      "sha256": "0b0238d1184b7267598b2f210f08da8ed7b15b7ac783f94834d0a9aec9edc2d7",
+      "source_archive_scope": "Author-preserved historical archive; source bytes identified by SHA-256; no new publication claimed."
+    }
+  ]
+}

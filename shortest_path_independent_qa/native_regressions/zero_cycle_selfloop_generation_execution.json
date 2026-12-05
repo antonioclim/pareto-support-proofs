@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "pareto_support_proofs.cli_generate",
+    "--instance",
+    "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_instance.json",
+    "--candidate",
+    "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_candidate.json",
+    "--certificate",
+    "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_certificate.json",
+    "--trace",
+    "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_trace.json"
+  ],
+  "elapsed_s": 0.11078267300035805,
+  "limits": {
+    "address_space_bytes": 268435456,
+    "cpu_s": 2,
+    "wall_s": 3
+  },
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "{\"certificate_written\": true, \"claim\": \"positive_weight_supportable\", \"trace_written\": true, \"trust_level\": \"P1_FULLY_CHECKABLE\"}\n"
+}

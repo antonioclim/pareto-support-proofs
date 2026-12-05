@@ -1,0 +1,51 @@
+{
+  "actual_runner_sha256": "0ff48ce4b3dd8f53f70c1893a2719f152b324b966abffa20a23d2c89540463f5",
+  "actual_upstream_run_study_sha256": "94be24e5251e6410b95c821af3455e438a99245f1ec73cd37dbdcf08aeb3a75c",
+  "architecture": "x86_64",
+  "checker_sha256": "aa3d0e19b35999a5a7b76f553bec64579215d90b2f5ea6377eb8cab92140fb85",
+  "clock": {
+    "adjustable": false,
+    "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+    "monotonic": true,
+    "resolution": 1e-09
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cpu_visible": {
+    "cpu MHz": "2596.150",
+    "cpu cores": "5",
+    "model name": "AMD EPYC 9V74 80-Core Processor",
+    "siblings": "5",
+    "vendor_id": "AuthenticAMD"
+  },
+  "historical_environment": "Not reused as provenance of this run.",
+  "independent_negative_sha256": "94c00f0a3bdfe294d5e13cdbea8cbb20356ec74b76404794f9b49b772a9745f5",
+  "limitations": "Local managed Linux environment; no CPU isolation or second-machine replication claimed.",
+  "logical_cpu_count": 5,
+  "packages": {
+    "Pillow": "12.3.0",
+    "PyYAML": "6.0.3",
+    "jsonschema": "4.26.0",
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5"
+  },
+  "phase3_protocol_sha256": "e71dca82dce343f404abcfd307337482ebc08c95a62be1827e37d2a9a039590f",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.41",
+  "python_executable": "python",
+  "python_version": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "reproduction_layer_version": "R1-candidate.1",
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "upstream_engine_version": "0.6.1",
+  "utc": "2026-10-17T09:55:19.545058+00:00"
+}

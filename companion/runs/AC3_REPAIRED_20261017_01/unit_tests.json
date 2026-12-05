@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "returncode": 0,
+  "scope": "retained upstream scientific tests with explicit metadata version distinctions plus nine zero-cycle regression tests on local0.6.2"
+}

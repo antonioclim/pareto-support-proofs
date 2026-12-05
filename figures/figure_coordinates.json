@@ -1,0 +1,34 @@
+{
+  "common_scale_from_S0": 10,
+  "alternative_outcomes": [
+    [
+      0,
+      10
+    ],
+    [
+      10,
+      0
+    ]
+  ],
+  "candidate_panel_a": [
+    4,
+    4
+  ],
+  "candidate_panel_b": [
+    6,
+    6
+  ],
+  "infeasible_average": [
+    5,
+    5
+  ],
+  "negative_integer_coefficients": [
+    1,
+    1
+  ],
+  "negative_coordinate_sum": [
+    -2,
+    -2
+  ],
+  "normalised_margin": 1
+}

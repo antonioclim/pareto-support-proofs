@@ -1,0 +1,10 @@
+batch_id,case_id,repetition,phase,generation_ns,generation_ms,checker_kernel_ms,digest_match,checker_status,claim,trust_level,certificate_bytes,atom_count,max_coefficient_bits,coefficient_sum_bits,strict_margin,oracle_calls
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p3_supportable,-2,warmup,84560207,84.560207,85.560416,True,VERIFIED,positive_weight_supportable,P1_FULLY_CHECKABLE,42140,0,0,0,,1
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p3_supportable,-1,warmup,86157874,86.157874,95.778351,True,VERIFIED,positive_weight_supportable,P1_FULLY_CHECKABLE,42140,0,0,0,,1
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p3_supportable,0,warmup,88165894,88.165894,84.220426,True,VERIFIED,positive_weight_supportable,P1_FULLY_CHECKABLE,42140,0,0,0,,1
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p3_unsupported,-2,warmup,130412582,130.412582,65.461458,True,VERIFIED,nonnegative_weight_unsupported,P1_FULLY_CHECKABLE,19339,3,1,2,1/3,3
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p3_unsupported,-1,warmup,140429021,140.429021,63.597864,True,VERIFIED,nonnegative_weight_unsupported,P1_FULLY_CHECKABLE,19339,3,1,2,1/3,3
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p3_unsupported,0,warmup,127797359,127.797359,70.39192,True,VERIFIED,nonnegative_weight_unsupported,P1_FULLY_CHECKABLE,19339,3,1,2,1/3,3
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p4_unsupported,-2,warmup,212860639,212.860639,96.31997,True,VERIFIED,nonnegative_weight_unsupported,P1_FULLY_CHECKABLE,23934,4,1,3,1/4,4
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p4_unsupported,-1,warmup,215423803,215.423803,110.506282,True,VERIFIED,nonnegative_weight_unsupported,P1_FULLY_CHECKABLE,23934,4,1,3,1/4,4
+OPTL_AC3_REPAIRED_SHORTEST_20261017_01,timing_shortest_L400_p4_unsupported,0,warmup,215599733,215.599733,91.478053,True,VERIFIED,nonnegative_weight_unsupported,P1_FULLY_CHECKABLE,23934,4,1,3,1/4,4

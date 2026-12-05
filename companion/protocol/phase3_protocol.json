@@ -1,0 +1,297 @@
+{
+  "protocol_id": "OPTL_R1_PHASE3_CONTROLLED_REPRODUCTION_v1",
+  "created_utc": "2026-10-17T09:22:55.598511+00:00",
+  "status": "LOCAL_SPECIFICATION_FIXED_BEFORE_PHASE3_EXECUTION",
+  "epistemic_status": "Historical results and Phase-2 diagnostics are already known. Not an independent external preregistration.",
+  "source_archive": {
+    "name": "Pareto_Support_Proofs_v0.6.1.zip",
+    "sha256": "b0645eb9ac54233f9d97c6fca2dec79d2d53147d5fbac76644c1df3e616d72d9"
+  },
+  "historical_protocol_sha256": "356a26e2c79b1a6827d24e4236484ef1586c29dc835a59b4bfc202785478ff1a",
+  "historical_correctness_corpus": {
+    "random_explicit": {
+      "p": [
+        2,
+        3,
+        4
+      ],
+      "seeds": [
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015
+      ],
+      "alternatives": 24,
+      "candidates_per_instance": 2
+    },
+    "random_assignment": {
+      "p": [
+        2,
+        3,
+        4
+      ],
+      "seeds": [
+        2001,
+        2002,
+        2003,
+        2004,
+        2005
+      ],
+      "n": 5,
+      "candidates_per_instance": 2
+    },
+    "random_shortest_path": {
+      "p": [
+        2,
+        3,
+        4
+      ],
+      "seeds": [
+        3001,
+        3002,
+        3003,
+        3004,
+        3005
+      ],
+      "n": 8,
+      "candidates_per_instance": 2
+    },
+    "random_knapsack": {
+      "p": [
+        2,
+        3,
+        4
+      ],
+      "seeds": [
+        4001,
+        4002,
+        4003,
+        4004
+      ],
+      "n": 10,
+      "candidates_per_instance": 2
+    },
+    "controlled_tight": {
+      "p": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "narrow_support_interval": {
+      "q": [
+        100000,
+        1000000,
+        10000000
+      ]
+    },
+    "reference_regression": 9
+  },
+  "historical_scaling_corpus": {
+    "assignment_positive": {
+      "n": [
+        20,
+        40,
+        60
+      ],
+      "p": [
+        2,
+        3,
+        4
+      ]
+    },
+    "shortest_path": {
+      "path_length": [
+        20,
+        100,
+        400
+      ],
+      "p": [
+        2,
+        3,
+        4
+      ],
+      "claims": [
+        "supportable",
+        "unsupported"
+      ],
+      "background_paths": "2^path_length"
+    }
+  },
+  "historical_count_reconciliation": {
+    "correctness": 190,
+    "scaling": 27,
+    "timing_case_objects": 8,
+    "total_retained_objects": 225,
+    "reference_examples_are_included_in_correctness": true
+  },
+  "execution_order": [
+    "Create separate working copy; inventory originals",
+    "Implement and inspect necessary provenance/format/documentation repairs in the working copy",
+    "Freeze exact source files and resolved environment before scientific execution",
+    "Run syntax/unit/schema and compatibility checks",
+    "Regenerate deterministic correctness/scaling/case objects into an empty output directory",
+    "Check each output with the matching standalone checker",
+    "Check negative mathematical content with a separately written arithmetic verifier",
+    "Run explicit boundary/constructive and resealed mutation diagnostics",
+    "Run the fresh serial descriptive timing batch",
+    "Aggregate from raw observations and compare with each historical version separately",
+    "Post-run source/integrity comparison and retention of all failures"
+  ],
+  "source_freeze": {
+    "required_before_runs": [
+      "relative paths, sizes and SHA-256 of all relevant source/schema/protocol files",
+      "Python executable/version and package versions actually used",
+      "OS, architecture and available machine information",
+      "exact command lines, working directory and UTC start time",
+      "output root distinct from all historical sources"
+    ],
+    "source_hash_mismatch_policy": "Invalidate that run as a clean reproduction; retain its outputs and diagnose before a new separately identified run."
+  },
+  "scientific_checks": {
+    "correctness": "Exact complete-image baseline on the fixed small corpus; no weight grid used as ground truth.",
+    "feasibility": "Re-evaluate decisions and outcomes rather than trusting stored objective vectors.",
+    "certificate_existence_vs_output": "Report observed support sizes/masses; do not reject mathematical validity solely because a valid certificate is nonminimal. Check generator-specific bounded-output claims separately.",
+    "tightness": "Generate original p=2..5 cases; separately perform direct construction/proper-subset checks p=2..8. Label them as distinct evidence types.",
+    "coefficient_constructions": {
+      "biobjective_B": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "chain_p": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "chain_B": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "method": "Exact arithmetic checks of proved constructions; not a new prevalence sample."
+    },
+    "boundary_cases": [
+      "no alternative outcome",
+      "duplicate outcomes and multiple decisions with candidate outcome",
+      "zero margin and zero weights",
+      "dominated but supportable candidate",
+      "strictly dominated candidate with one negative alternative",
+      "degenerate optimal bases",
+      "positive vs non-negative support example in three objectives",
+      "gcd normalisation",
+      "real perturbation just below and at the strict threshold",
+      "candidate feasibility and objective transformations",
+      "malformed canonical JSON and schema mismatch"
+    ],
+    "mutations": {
+      "historical_resealed_cases": 24,
+      "policy": "Retain all and report rejection reasons; do not count unsupported format rejections as semantic arithmetic detection without identifying the layer."
+    },
+    "trust_boundary": "All positive binary-linear objects lacking scalar proof remain P2. Successful execution is not a promotion criterion."
+  },
+  "format_policy": {
+    "preserve_historical_files": true,
+    "historical_user_context_mismatch": "Treat as version incompatibility, not a false mathematical certificate.",
+    "new_schema": "Assign a distinct format identifier if accepted fields or semantics change; otherwise preserve the v061 strict accepted-field contract.",
+    "migration": "No silent resealing of old objects. Any necessary conversion must be explicit, source-hash linked and tested."
+  },
+  "timing": {
+    "batch_id": "OPTL_R1_FRESH_TIMING_01",
+    "case_definition": "Use the eight case definitions in the frozen v061 timing_case_definitions; retain IDs and inputs unless an error is documented before running.",
+    "warmups_per_case": 3,
+    "measured_repetitions_per_case": 30,
+    "clock": "time.perf_counter_ns",
+    "execution": "serial, one Python process, no simultaneous experimental jobs",
+    "order": "For each case and repetition: generator, then matching in-process checker. Preserve this inherited order and state the potential order/cache effect; no randomisation is claimed.",
+    "generator_scope": "Core exact generation call on the prepared instance/candidate. Record the precise callable and boundaries.",
+    "checker_scope": "Matching checker_file call including file read/JSON parsing and validation; excludes fresh interpreter/subprocess startup. Input files must exist before the timed checker call.",
+    "file_write_scope": "Certificate serialization/write performed outside the measured checker call; record whether excluded from generator timing too.",
+    "primary_statistic": "median(generation_ms) / median(checker_ms)",
+    "ratio_units": "dimensionless",
+    "component_units": "milliseconds",
+    "descriptive_statistics": [
+      "median",
+      "Q1",
+      "Q3",
+      "IQR",
+      "minimum",
+      "maximum"
+    ],
+    "bootstrap": {
+      "enabled": true,
+      "resamples": 3000,
+      "seed": 20261017,
+      "interpretation": "Descriptive within-run resampling intervals, not independent-machine or population inference."
+    },
+    "outliers": "Retain all measured observations. No post-hoc trimming.",
+    "performance_gate": "None. Checking slower than generation is a reportable result, not grounds for discarding a case.",
+    "historical_batches": "Keep v060, v061 and R1 separate. Never pool repeats or describe new values as recovery of historical execution."
+  },
+  "failure_policy": {
+    "retain_every_failure": true,
+    "no_silent_case_deletion": true,
+    "timeouts": "Report as timeouts/censored attempts, not proof of unsupportedness or a passing result. Do not invent the completed count.",
+    "reruns": "Any fix yields a new source freeze and separately identified run; retain the failed predecessor.",
+    "acceptance": "No unresolved mathematical validity mismatch; provenance consistency for new runs; all conclusions limited to observed evidence."
+  },
+  "required_outputs": [
+    "source_manifest_before.json",
+    "resolved_environment.json",
+    "commands_and_run_events.jsonl",
+    "instance_candidate_manifest.json",
+    "raw correctness/scaling results",
+    "matching_checker_reports.jsonl",
+    "independent_negative_reports.jsonl",
+    "mutation_results.json",
+    "raw timing CSV with all repeats",
+    "processed tables derived from raw files",
+    "historical_vs_new_comparison.json",
+    "source_manifest_after.json",
+    "failure_and_limitation_register.md"
+  ],
+  "phase2_diagnostics": "403-matrix exact checks and associated constructions were already performed; they are not Phase-3 preregistered results."
+}

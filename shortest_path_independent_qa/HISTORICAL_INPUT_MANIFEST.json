@@ -1,0 +1,27 @@
+[
+  {
+    "path": "prepare_cases.py",
+    "size_bytes": 7189,
+    "sha256": "2bba82ea92ec4630debde67c42d35127b833dd68434b6f83cf539e887b9fb3d7"
+  },
+  {
+    "path": "run_invariant_qa.py",
+    "size_bytes": 9085,
+    "sha256": "b1d5711d776e1a0f49f9a4dc8573bd24dd2e68faea9754eb10d4896fe2365972"
+  },
+  {
+    "path": "FIXED_CASES.jsonl",
+    "size_bytes": 2627686,
+    "sha256": "52c41901ec901f01ad9e4715fcf60cb2bba3fa3435bfe52a07710b8f8dcd39a7"
+  },
+  {
+    "path": "FIXED_PROTOCOL.json",
+    "size_bytes": 2413,
+    "sha256": "bcb3fbf628f238f528de12b7e77b8e65dd82c66c889617154f795e675f681e1e"
+  },
+  {
+    "path": "INVARIANT_PROOF.md",
+    "size_bytes": 8764,
+    "sha256": "42186d912628048df86813cbbcf44e0e3f628e7f570fc500802d56125b70258d"
+  }
+]

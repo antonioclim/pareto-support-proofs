@@ -1,0 +1,42 @@
+{
+  "format": "pareto-support-instance",
+  "objective_transform": [
+    {
+      "multiplier": "2",
+      "offset": "7",
+      "sense": "min"
+    },
+    {
+      "multiplier": "3",
+      "offset": "-9",
+      "sense": "max"
+    }
+  ],
+  "problem": {
+    "alternatives": [
+      {
+        "id": "x0",
+        "raw_objectives": [
+          "6",
+          "-6"
+        ]
+      },
+      {
+        "id": "x1",
+        "raw_objectives": [
+          "0",
+          "-10"
+        ]
+      },
+      {
+        "id": "x2",
+        "raw_objectives": [
+          "10",
+          "0"
+        ]
+      }
+    ],
+    "type": "explicit_image"
+  },
+  "schema_version": "1.0.0"
+}

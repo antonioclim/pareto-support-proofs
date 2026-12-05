@@ -1,0 +1,118 @@
+{
+  "case": "zero_cycle_two_vertices",
+  "checks": {
+    "candidate_fixture_binary_identical_to_AC2": true,
+    "checker_P1_verified": true,
+    "checker_exit0": true,
+    "deterministic_policy_expected_path": true,
+    "exact_scalar_optimum1": true,
+    "generator_declares_0_6_2": true,
+    "generator_exit0": true,
+    "instance_fixture_binary_identical_to_AC2": true,
+    "native_candidate_outcome_one_one": true,
+    "no_stderr": true,
+    "one_exchange_iteration": true,
+    "simple_returned_path_native": true,
+    "strict_positive_weights": true,
+    "unchanged_checker_reports_0_6_1": true
+  },
+  "determinism_scope": "Expected deterministic path checked once; hash fixed. Generation was not repeated for this individual comparison; the full-suite reordering regression is separate evidence.",
+  "hashes": {
+    "zero_cycle_two_vertices_candidate.json": "deff58149010c7c581ed8f36fa65679947e7c98ec90b10ce77e19f546effd0f4",
+    "zero_cycle_two_vertices_certificate.json": "c62ad2b90b78e7d4617e2e92635f5ef2c91930e7f588277f828c78f444bd7438",
+    "zero_cycle_two_vertices_checker_report.json": "d4c619b1b8aaa72e6da042456462804bd4b79397e78029ffea9b964845cc70b1",
+    "zero_cycle_two_vertices_instance.json": "45e637a18f6e37a16effb095498af450aaf3525919545b14ae498d909a27c306",
+    "zero_cycle_two_vertices_trace.json": "362eb5402b7523bd5d792e3a999d758a1fe6dce87f67fb134aad98dfedfe48a3"
+  },
+  "new_checker_execution": {
+    "command": [
+      "python",
+      "-I",
+      "companion/engine_v0.6.2/checker/verify_certificate.py",
+      "--instance",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_instance.json",
+      "--certificate",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_certificate.json",
+      "--require-p1",
+      "--report",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_checker_report.json"
+    ],
+    "elapsed_s": 0.07733770900085801,
+    "limits": {
+      "address_space_bytes": 268435456,
+      "cpu_s": 2,
+      "wall_s": 3
+    },
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{\"certificate_digest\":\"sha256:f664beecbab4e620a854862da23d78465487db2217bef69dd9b32f2b39d6f459\",\"checker\":{\"dependencies\":\"python-standard-library-only\",\"name\":\"pareto-support-checker\",\"version\":\"0.6.1\"},\"claim\":\"positive_weight_supportable\",\"instance_digest\":\"sha256:a614b832a079f154e5fc4af2ad2c8330df7f098b4d13d9d332a54f41b03e30a3\",\"objective_dimension\":2,\"status\":\"VERIFIED\",\"trusted_global_optimisation_calls\":0,\"verification_level\":\"P1_FULLY_CHECKABLE\",\"weight_floor\":\"1/2\"}\n"
+  },
+  "new_generation_execution": {
+    "command": [
+      "python",
+      "-m",
+      "pareto_support_proofs.cli_generate",
+      "--instance",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_instance.json",
+      "--candidate",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_candidate.json",
+      "--certificate",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_certificate.json",
+      "--trace",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_trace.json"
+    ],
+    "elapsed_s": 0.09177382100460818,
+    "limits": {
+      "address_space_bytes": 268435456,
+      "cpu_s": 2,
+      "wall_s": 3
+    },
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{\"certificate_written\": true, \"claim\": \"positive_weight_supportable\", \"trace_written\": true, \"trust_level\": \"P1_FULLY_CHECKABLE\"}\n"
+  },
+  "new_report": {
+    "certificate_digest": "sha256:f664beecbab4e620a854862da23d78465487db2217bef69dd9b32f2b39d6f459",
+    "checker": {
+      "dependencies": "python-standard-library-only",
+      "name": "pareto-support-checker",
+      "version": "0.6.1"
+    },
+    "claim": "positive_weight_supportable",
+    "instance_digest": "sha256:a614b832a079f154e5fc4af2ad2c8330df7f098b4d13d9d332a54f41b03e30a3",
+    "objective_dimension": 2,
+    "status": "VERIFIED",
+    "trusted_global_optimisation_calls": 0,
+    "verification_level": "P1_FULLY_CHECKABLE",
+    "weight_floor": "1/2"
+  },
+  "old_ac2_execution": {
+    "bounded_failure": true,
+    "candidate_feasible": true,
+    "candidate_outcome": [
+      1,
+      1
+    ],
+    "command": [
+      "python",
+      "-m",
+      "pareto_support_proofs.cli_generate",
+      "--instance",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_instance.json",
+      "--candidate",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_candidate.json",
+      "--certificate",
+      "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_generated_certificate.json"
+    ],
+    "elapsed_s": 2.5756340289954096,
+    "limits": {
+      "address_space_bytes": 268435456,
+      "cpu_s": 2,
+      "wall_s": 3
+    },
+    "returncode": -9,
+    "stderr": "",
+    "stdout": ""
+  },
+  "passed": true
+}

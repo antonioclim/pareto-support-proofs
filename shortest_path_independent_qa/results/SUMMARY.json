@@ -1,0 +1,31 @@
+{
+  "source_root": "companion/engine_v0.6.2",
+  "frozen_oracle_sha256": "f796349e5492aae893f315b2a8fe7ddcac924b15e4cf8da05b0b4e278ffa4696",
+  "source_unchanged": true,
+  "source_files": {
+    "checker/verify_certificate.py": "aa3d0e19b35999a5a7b76f553bec64579215d90b2f5ea6377eb8cab92140fb85",
+    "src/pareto_support_proofs/__init__.py": "5e1c7cb15a01871cae55dbec7315e642cd5e442d6993eece16cb075c3fde2cce",
+    "src/pareto_support_proofs/canonical.py": "8b318bb86fb440b5a42fb07bfe2d54f89841f13cced3eec934be193365b30204",
+    "src/pareto_support_proofs/cli_generate.py": "2f29e177ceabcdf9132b0834abab9fa2304b07eea4351d1597bef8357c25364b",
+    "src/pareto_support_proofs/exact.py": "6f4b0a68c3ada44bcc6668788a7ce8b65071a320327e240c5f80525018f48b2b",
+    "src/pareto_support_proofs/generator.py": "3a19829465e081a7c7d79120200b31f156357bac19f931a3908972f32dd65c98",
+    "src/pareto_support_proofs/instance.py": "b04d2731be766fa463997243e819c98ce946b76ed5937280f6577722a54c08eb",
+    "src/pareto_support_proofs/oracles.py": "f796349e5492aae893f315b2a8fe7ddcac924b15e4cf8da05b0b4e278ffa4696",
+    "src/pareto_support_proofs/study_instances.py": "0f6697be89712cca279767c31491bf45a66c72d4dac66d9949524ccb055715f4"
+  },
+  "QA_input_manifest_sha256": "5c5ed8cc4d44e768fc139fc2328b4032ef8a839c288786af4e103bb2093838ac",
+  "statistics": {
+    "cases": 3703,
+    "scalar_queries": 18515,
+    "independent_path_and_optimum_checks": 18515,
+    "independent_P1_potential_checks": 18515,
+    "generator_cases": 93,
+    "generator_supported": 75,
+    "generator_unsupported": 18,
+    "matching_P1_certificates": 93,
+    "boundary_weight_queries": 7406,
+    "maximum_simple_paths": 34,
+    "failures": []
+  },
+  "scope": "Finite exhaustive/seeded supplemental checks; not independent human certification; no benchmark timing"
+}

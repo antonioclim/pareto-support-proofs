@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Pre-publication preparation snapshot; cite the real version DOI after it is assigned."
+title: "Pareto Support Proofs: repaired R1 controlled-reproduction companion"
+version: "OPTL-R1-20261017"
+type: software
+authors:
+  - family-names: "Clim"
+    given-names: "Antonio"
+    orcid: "https://orcid.org/0000-0003-4745-0431"
+repository-code: "https://github.com/antonioclim/pareto-support-proofs"
+license:
+  - BSD-3-Clause
+  - CC-BY-4.0
+abstract: "R1 companion with engine 0.6.2, preserved checker 0.6.1 and reproduction layer AC3-candidate.1."

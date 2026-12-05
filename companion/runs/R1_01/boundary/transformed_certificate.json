@@ -1,0 +1,72 @@
+{
+  "candidate": {
+    "decision": {
+      "id": "x0"
+    },
+    "decision_digest": "sha256:6d297b49b9fa7f1100480b3a463da2cbd5aaf96f2ddb4769b3832662f74853d7",
+    "outcome": [
+      "19",
+      "9"
+    ]
+  },
+  "canonicalisation": "psp-json-c14n-1",
+  "claim": "nonnegative_weight_unsupported",
+  "format": "pareto-support-certificate",
+  "instance_digest": "sha256:0de8544942637f903e0eb297f75d33d17e9585b47babc89bdf83d83743e20217",
+  "integrity": {
+    "algorithm": "sha256",
+    "canonicalisation": "psp-json-c14n-1",
+    "certificate_digest": "sha256:5695c8de835b39ff92e196ea029cad547448524542b366e3a83ec0df17b39f77"
+  },
+  "negative_payload": {
+    "atoms": [
+      {
+        "coefficient": "13",
+        "decision": {
+          "id": "x1"
+        },
+        "decision_digest": "sha256:31133d90b49bcd6d454458307dac7d5b1ccf406f86402e4ebb48b6b02bf3046c",
+        "outcome": [
+          "7",
+          "21"
+        ]
+      },
+      {
+        "coefficient": "12",
+        "decision": {
+          "id": "x2"
+        },
+        "decision_digest": "sha256:9f9363f842fb2e014b46e566e52dbe8a68c9f1d2941f79d9c4e239ac855b107a",
+        "outcome": [
+          "27",
+          "-9"
+        ]
+      }
+    ],
+    "coefficient_sum": "25",
+    "coordinate_sums": [
+      "-60",
+      "-60"
+    ],
+    "normalisation": "primitive-positive-integers-gcd-1",
+    "strict_margin": "12/5"
+  },
+  "problem_type": "explicit_image",
+  "provenance": {
+    "algorithm": "exact-exchange-v1",
+    "context": {
+      "case_id": "transformed",
+      "protocol_sha256": "e71dca82dce343f404abcfd307337482ebc08c95a62be1827e37d2a9a039590f"
+    },
+    "deterministic": true,
+    "exact_arithmetic": "fractions.Fraction",
+    "generator": {
+      "name": "pareto-support-proofs",
+      "version": "0.6.1"
+    },
+    "oracle_adapter": "explicit_enumeration_exact_v1",
+    "trace_digest": "sha256:393dd86d78077d512b1bc7fa87ded512be6b9be205e8143d65d65a50c02ab71b"
+  },
+  "schema_version": "1.0.0",
+  "trust_level": "P1_FULLY_CHECKABLE"
+}

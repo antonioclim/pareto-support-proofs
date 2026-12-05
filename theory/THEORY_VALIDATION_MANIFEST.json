@@ -1,0 +1,71 @@
+{
+  "scope": "Every regular file below this directory except THEORY_VALIDATION_MANIFEST.json",
+  "hash_algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5579,
+      "sha256": "ffb848b19ae81ba0a0dc903d0f5b818e9653c1a9050d6f5951fece7df7c7539f"
+    },
+    {
+      "path": "biobjective_mass_bound_proof.md",
+      "bytes": 7231,
+      "sha256": "d7f67769365e5a8b9546aa4e717581bb5b16c161af71f69ebe34767cde9de99f"
+    },
+    {
+      "path": "biobjective_results/biobjective_mass_cases.csv",
+      "bytes": 1099,
+      "sha256": "114232bf06a3e246efb3ba00f451f566141f1f3f02bdc9f9a2c7372c21495bcf"
+    },
+    {
+      "path": "biobjective_results/biobjective_mass_results.json",
+      "bytes": 7574,
+      "sha256": "1a056fb158b397248f1c5dd3958ae6fbdfd309980abe83f7868ce4d0cf823832"
+    },
+    {
+      "path": "biobjective_results_optimised/biobjective_mass_cases.csv",
+      "bytes": 1099,
+      "sha256": "114232bf06a3e246efb3ba00f451f566141f1f3f02bdc9f9a2c7372c21495bcf"
+    },
+    {
+      "path": "biobjective_results_optimised/biobjective_mass_results.json",
+      "bytes": 7576,
+      "sha256": "d7022470eb7c931e722ac3671a8511552c186ce083677b8bf7c2f26f5db7fa2a"
+    },
+    {
+      "path": "efficient_certificate_bounds_proof.md",
+      "bytes": 5044,
+      "sha256": "461a1e0aae756f76e99dbc41e7f248d126a63bb93572b25b007a3a1f9295bbde"
+    },
+    {
+      "path": "results/efficient_certificate_bounds_cases.csv",
+      "bytes": 14604,
+      "sha256": "10d65ff4b9d4c1b77c18a8b64b1fa6d90ddfe55dc77a7e2c47d5e9b97bb4d8e6"
+    },
+    {
+      "path": "results/efficient_certificate_bounds_results.json",
+      "bytes": 4666,
+      "sha256": "a70bce36f5628d611eef4fd94d0288f2ecaf2af68cb1d7417593f32b483b5f2d"
+    },
+    {
+      "path": "results_optimised/efficient_certificate_bounds_cases.csv",
+      "bytes": 14604,
+      "sha256": "10d65ff4b9d4c1b77c18a8b64b1fa6d90ddfe55dc77a7e2c47d5e9b97bb4d8e6"
+    },
+    {
+      "path": "results_optimised/efficient_certificate_bounds_results.json",
+      "bytes": 4666,
+      "sha256": "49454e10ed63dc544f045dd0b894d12c0388106a8e076254e22b2744cc2cc327"
+    },
+    {
+      "path": "validate_biobjective_mass_bound.py",
+      "bytes": 9954,
+      "sha256": "6c34883a0781787ad2c52144b9345b9edd8c14925c4378969cb64964a67823a2"
+    },
+    {
+      "path": "validate_efficient_certificate_bounds.py",
+      "bytes": 13372,
+      "sha256": "2d96eee32063054200dd46ccdd43cd026c93c30f6e2f6700b05fe8c12b65e065"
+    }
+  ]
+}

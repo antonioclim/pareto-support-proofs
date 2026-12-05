@@ -1,0 +1,77 @@
+[
+  {
+    "path": "EXECUTION_COMMAND.json",
+    "size_bytes": 579,
+    "sha256": "3c65c1935faf213aaf6d181ca51fc649def68a4c567647194374a0a1297f1abc"
+  },
+  {
+    "path": "EXECUTION_RESULT.json",
+    "size_bytes": 100,
+    "sha256": "778aad89968348aefc630596fc680fd2f26804ccdcec408fe932d1f80ed1b21f"
+  },
+  {
+    "path": "FIXED_CASES.jsonl",
+    "size_bytes": 2627686,
+    "sha256": "52c41901ec901f01ad9e4715fcf60cb2bba3fa3435bfe52a07710b8f8dcd39a7"
+  },
+  {
+    "path": "FIXED_PROTOCOL.json",
+    "size_bytes": 2413,
+    "sha256": "bcb3fbf628f238f528de12b7e77b8e65dd82c66c889617154f795e675f681e1e"
+  },
+  {
+    "path": "INVARIANT_PROOF.md",
+    "size_bytes": 8764,
+    "sha256": "42186d912628048df86813cbbcf44e0e3f628e7f570fc500802d56125b70258d"
+  },
+  {
+    "path": "POST_EXECUTION_QA.json",
+    "size_bytes": 3378,
+    "sha256": "01318ea4c4ff99cca6c2205e78300862ab08ed73f50e9670b8db021213424967"
+  },
+  {
+    "path": "POST_EXECUTION_REAUDIT.md",
+    "size_bytes": 8454,
+    "sha256": "ae3aa81a0691c1e521c3a98fa06d65ca986975c9060f18289b6493069bc0252e"
+  },
+  {
+    "path": "PRE_EXECUTION_CHECK.json",
+    "size_bytes": 1203,
+    "sha256": "dbd51ec37182939368c4accf0a0bf5d3e760ab66ace636c6a169de2f323a8cba"
+  },
+  {
+    "path": "PRE_EXECUTION_MANIFEST.json",
+    "size_bytes": 745,
+    "sha256": "5c5ed8cc4d44e768fc139fc2328b4032ef8a839c288786af4e103bb2093838ac"
+  },
+  {
+    "path": "native_qa.stderr.log",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "native_qa.stdout.log",
+    "size_bytes": 341,
+    "sha256": "a49f10c84f797c4580e897b2d6107a899ac28a5ab87615f69a3d1b904ea33974"
+  },
+  {
+    "path": "prepare_cases.py",
+    "size_bytes": 7189,
+    "sha256": "2bba82ea92ec4630debde67c42d35127b833dd68434b6f83cf539e887b9fb3d7"
+  },
+  {
+    "path": "results/CASE_RESULTS.jsonl",
+    "size_bytes": 1581326,
+    "sha256": "453518af339ae1264fe7bcdf38e18d72d5b963fb6a773d6f53ceed4582f18687"
+  },
+  {
+    "path": "results/SUMMARY.json",
+    "size_bytes": 1873,
+    "sha256": "6d74d29fbc0a54f1cb99bf22ba9d37614e4a3b69c64b3bac6b257c739e30618d"
+  },
+  {
+    "path": "run_invariant_qa.py",
+    "size_bytes": 9085,
+    "sha256": "b1d5711d776e1a0f49f9a4dc8573bd24dd2e68faea9754eb10d4896fe2365972"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "comparison_policy": {
+    "generator_provenance": "must identify0.6.2 and this protocol; not silently reseal historical objects",
+    "non_shortest_path_mathematical_payloads_and_traces": "must remain equal",
+    "semantic_inputs_and_candidates": "must remain equal to historical",
+    "shortest_path_outputs": "exact optimal tied decisions may change; record every changed payload/trace and re-evaluate its mathematics,classification,P1 proof and retained input"
+  },
+  "corpus": {
+    "P1": 213,
+    "P2": 12,
+    "correctness": 190,
+    "existing_boundary_groups": 18,
+    "independent_negative": 102,
+    "mutations": 24,
+    "objects": 225,
+    "scaling": 27,
+    "timing_objects": 8
+  },
+  "engine": "0.6.2 local unpublished successor of preserved0.6.1",
+  "identifier": "OPTL_AC3_REPAIR_PROTOCOL_20261017_v1",
+  "limits": [
+    "historical0.6.1 runner hash gap remains",
+    "binary positive objects remain P2",
+    "not formal proof-assistant/software verification",
+    "single managed Linux environment"
+  ],
+  "no_new_study": "Fixed validation and targeted regressions for proved defect;no new research study or second machine required",
+  "parent_protocol_sha256": "e71dca82dce343f404abcfd307337482ebc08c95a62be1827e37d2a9a039590f",
+  "regressions": [
+    "Both AC2 zero-cycle fixtures terminate under bounded CLI and produce simple optimal paths and P1 certificates accepted by isolated unchanged checker",
+    "Equal-cost alternatives,parallel edges,zero scalar weights,disconnected nodes and strict improvements",
+    "Independent finite simple-path enumeration against scalar adapter",
+    "Existing output directory full-tree identity after collision;invalid IDs create no paths;new owned directory retains own failure log"
+  ],
+  "scientific_changes": [
+    "CODE-001: strict scalar-distance predecessor updates; equal distances retain incumbent; deterministic sorted traversal retained",
+    "RUN-001: fatal logging belongs only to the invocation that created the new output directory"
+  ],
+  "source_freeze": "Manifest source/schema/test/protocol files and actual environment before any successor import or execution;verify post-run identity;preserve every failed attempt",
+  "stage": "prospective local protocol, frozen before successor execution; not external preregistration",
+  "timing": {
+    "batch_id": "OPTL_AC3_REPAIRED_SHORTEST_20261017_01",
+    "bootstrap": "3000 paired-index resamples,shared sequential Random(20261017) across these three selected cases;empirical percentile endpoints;descriptive only",
+    "clock": "time.perf_counter_ns",
+    "excluded_other_timing_definitions": 5,
+    "included_case_ids": [
+      "timing_shortest_L400_p3_supportable",
+      "timing_shortest_L400_p3_unsupported",
+      "timing_shortest_L400_p4_unsupported"
+    ],
+    "measured_per_case": 30,
+    "order": "inherited definition order;generator then matching in-process checker;serial",
+    "outliers": "all retained,no trimming",
+    "performance_gate": null,
+    "reason": "Only shortest-path implementation changed; all eight case objects regenerated for corpus validation,only three affected cases timed",
+    "scope": "same timed call boundaries as R1;no machine-population or speedup inference;no pooling/substitution of R1_01 or AC2",
+    "total_measured": 90,
+    "total_warmups": 9,
+    "warmups_per_case": 3
+  },
+  "unchanged": [
+    "mathematical problem and nonnegative nonzero weights",
+    "checker bytes and schema contract v061/context",
+    "pre-existing scientific source, input, result and historical-manifest content; distribution presentation differences are identified separately",
+    "all case definitions,seeds,baseline classifications,canonical figure and nine proofs"
+  ]
+}

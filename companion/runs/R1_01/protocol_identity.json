@@ -1,0 +1,12 @@
+{
+  "execution_resolution": {
+    "bootstrap": "3000 paired-index resamples for per-case median ratio and component medians; one Random(20261017) stream",
+    "case_timeout_seconds": 600,
+    "historical_source_policy": "preserved engine_v0.6.1; wrapper redirects outputs only; no historical JSON is relabelled as newly generated",
+    "outer_run_timeout": "none; operator may explicitly interrupt",
+    "timing_case_order": "upstream timing_case_definitions order",
+    "timing_serialisation": "write current certificate after generator timer and before checker timer"
+  },
+  "sha256": "e71dca82dce343f404abcfd307337482ebc08c95a62be1827e37d2a9a039590f",
+  "source_manifest_sha256": "43c6596c73863d95c34dcfc8a95b928473a11e310c9dc1a5f985adcc6d79f33e"
+}

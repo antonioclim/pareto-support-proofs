@@ -1,0 +1,13 @@
+{
+  "cases": 3703,
+  "scalar_queries": 18515,
+  "independent_path_and_optimum_checks": 18515,
+  "independent_P1_potential_checks": 18515,
+  "generator_cases": 93,
+  "generator_supported": 75,
+  "generator_unsupported": 18,
+  "matching_P1_certificates": 93,
+  "boundary_weight_queries": 7406,
+  "maximum_simple_paths": 34,
+  "failures": []
+}

@@ -1,0 +1,324 @@
+{
+  "purpose": "Scientific record provenance for this distribution. Original bytes are retained in the author-held evidence archive; the cited historical release provides the published antecedent. These derived presentations are not represented as original execution records.",
+  "records": [
+    {
+      "path": "CORRECTED_SUCCESSOR_VALIDATION.md",
+      "original_sha256": "b1c7c022d91928d5c3255c7203524e0294229098348648a63b1121040fa3d748",
+      "original_bytes": 9596,
+      "distributed_sha256": "fa456995b5a2583cd20f62eb4cf77b33eabb57ae02c8ded7b8a3b31ff89099e3",
+      "distributed_bytes": 8201,
+      "changes": [
+        "Updated current reproduction entrypoint, explicit guard description and record-derivation scope; all retained scientific tables and unfavourable results preserved."
+      ]
+    },
+    {
+      "path": "companion/README.md",
+      "original_sha256": "fcd2fc3f1936373dbb4ee81c14b74ac047b8b83e197992715bc4bff8ba1d6677",
+      "original_bytes": 1283,
+      "distributed_sha256": "6d9a47429e740ed4a247a256c220f70e2b11c1f1d1941a93574cf4791c51d113",
+      "distributed_bytes": 1670,
+      "changes": [
+        "Replaced packaging-specific entrypoint with current scientific component and provenance account."
+      ]
+    },
+    {
+      "path": "companion/docs/CONTROLLED_REPRODUCTION.md",
+      "original_sha256": "0a9cca89846b18e01450b9608e2d01838b22ac30d32ff5325974a7fd4ce46446",
+      "original_bytes": 2663,
+      "distributed_sha256": "c49a7077e997ed08f71bd94dbe95290706067b91910b528d0ae56a7288e2b037",
+      "distributed_bytes": 221,
+      "changes": [
+        "Superseded stale instructions by current root reproduction guide."
+      ]
+    },
+    {
+      "path": "companion/docs/FAILURES_AND_LIMITATIONS.md",
+      "original_sha256": "33c6c2c5973cf2ae592d32a4607006f5596d54ad15214a3296620ec3b95b4e98",
+      "original_bytes": 1405,
+      "distributed_sha256": "eabbcc34d57386a804f720df1601525f90bb0c88276d88763847cd85220ad571",
+      "distributed_bytes": 1417,
+      "changes": [
+        "Corrected relative scientific documentation paths."
+      ]
+    },
+    {
+      "path": "companion/engine_v0.6.2/README.md",
+      "original_sha256": "b7cd7bc6f33f17352a4324da95a427aa719e85909fb6d44919b878c8f52392de",
+      "original_bytes": 5614,
+      "distributed_sha256": "9ddd21089ef1e2bcea89598150c710c4fc9c6cd226b70aca7bebbb5329e67e70",
+      "distributed_bytes": 5727,
+      "changes": [
+        "Clarified historical metadata snapshot and replaced absolute placeholder path; scientific description retained."
+      ]
+    },
+    {
+      "path": "companion/runs/AC3_REPAIRED_20261017_01/commands_and_run_events.jsonl",
+      "original_sha256": "c7cf6e66fa2b1a438d930d8543bf34ad236a140ab8e5688279bd885e1be38df9",
+      "original_bytes": 78433,
+      "distributed_sha256": "28608627d16812b4503ec2cf5d9f787cfd7d46ab933ecbf125175c3cf1f78d91",
+      "distributed_bytes": 78255,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "companion/runs/AC3_REPAIRED_20261017_01/resolved_environment.json",
+      "original_sha256": "3632e44fd6ce11e24c431dcd9c4509b6d33afa8f0c4dc2993efd3810b96a0df6",
+      "original_bytes": 2158,
+      "distributed_sha256": "26e38c1d2e1edff427504ca6b630fc4ca7c4e60c36496b01a7c90e15d0a7de22",
+      "distributed_bytes": 1980,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "companion/runs/AC3_REPAIRED_20261017_01/unit_tests.json",
+      "original_sha256": "9e7f4ee028382d78a3f7601eec24bc51e6a5a40af19fadffdb3a7b5f848e1609",
+      "original_bytes": 323,
+      "distributed_sha256": "ff4bde02948738de99954eca5303c23498d581ce9e1004bae93449d7cf638b66",
+      "distributed_bytes": 275,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "companion/runs/R1_01/commands_and_run_events.jsonl",
+      "original_sha256": "a5ff6485c013332baa3727cec0c761b8a8fc38f7db10c3886abbcbd1578a5568",
+      "original_bytes": 71973,
+      "distributed_sha256": "80357af78c944ca34485527d8d9fe912e541a9358b8462d04a8f1e0ad98aab95",
+      "distributed_bytes": 71833,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "companion/runs/R1_01/resolved_environment.json",
+      "original_sha256": "58575eaadd4fa226e4ae9c25e515938bb39a125a41fe292fbcd50598ee0cd17e",
+      "original_bytes": 1739,
+      "distributed_sha256": "880a760dac0a394f040450ec541d5017c0155c997fdcfd7d202ec2c13c617634",
+      "distributed_bytes": 1723,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "companion/runs/R1_01/unit_tests.json",
+      "original_sha256": "1b16d027b2797625b269483732ed157e8faace6a2aadd2a5eb614063f4b3b2af",
+      "original_bytes": 219,
+      "distributed_sha256": "e73e773954d427c41afec58d4e297704b537f51876e5a77cd532ef6f29daa520",
+      "distributed_bytes": 203,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/EXECUTION_COMMAND.json",
+      "original_sha256": "3c65c1935faf213aaf6d181ca51fc649def68a4c567647194374a0a1297f1abc",
+      "original_bytes": 579,
+      "distributed_sha256": "4184c0e976b7c32c04c0e1f5ec0d97cf65593f946b707d95b0080808e5fefd1d",
+      "distributed_bytes": 443,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/FIXED_PROTOCOL.json",
+      "original_sha256": "bcb3fbf628f238f528de12b7e77b8e65dd82c66c889617154f795e675f681e1e",
+      "original_bytes": 2413,
+      "distributed_sha256": "5aede93f2a31c180a66d9dedc2a3d69d20b8c324fb95ba646bc86c029875522b",
+      "distributed_bytes": 2400,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/INVARIANT_PROOF.md",
+      "original_sha256": "42186d912628048df86813cbbcf44e0e3f628e7f570fc500802d56125b70258d",
+      "original_bytes": 8764,
+      "distributed_sha256": "b2b742a391d8fabf0e32cf668462f02e4fe19af8aa1b5f646f93b551f7aad3be",
+      "distributed_bytes": 8786,
+      "changes": [
+        "Reworded coordination/context only; six-step mathematical proof and all hypotheses retained."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_OLD_NEW_COMPARISON.json",
+      "original_sha256": "1dfd7c6429e6b92b730971c37a374fa87a1ebd9e625620ca9d9f8365287eb2fb",
+      "original_bytes": 5208,
+      "distributed_sha256": "7f9b7e5556a0f316da5dda80146f5ef38fe69f404394b2662bbc7cccdf2b9576",
+      "distributed_bytes": 4894,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_checker_execution.json",
+      "original_sha256": "fe2ed289b9438eed6e9a621574ab49b6c1706e7e43adcd428fad8a08c3dfa31b",
+      "original_bytes": 1306,
+      "distributed_sha256": "bfd9989e5ffa5f43d1562f681e166d6a9f10ab490184b98b16203ea4d3be5cd7",
+      "distributed_bytes": 1157,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/native_regressions/zero_cycle_selfloop_generation_execution.json",
+      "original_sha256": "7688f378d6515436a8b0fc8f91d38bb3aa67db19b91ed1dc40b83c49840fc5a4",
+      "original_bytes": 927,
+      "distributed_sha256": "ccd725ebcd8fb68ce4eb647bf8256b17923c75872ed27c53a70d915fa90e78bd",
+      "distributed_bytes": 837,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_OLD_NEW_COMPARISON.json",
+      "original_sha256": "a931a7b736ee9e467ebf4a828b7147d62b1807bccf8ff4129e3a37c98b329434",
+      "original_bytes": 5273,
+      "distributed_sha256": "122f3ead57bf32f8825d1deb5fad94996a465b34b412dadea8755362f282cd64",
+      "distributed_bytes": 4959,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_checker_execution.json",
+      "original_sha256": "4b443153087b2cd87b5ab5274272c7a147f4977dc25489ff44d97f65b08b9b6a",
+      "original_bytes": 1318,
+      "distributed_sha256": "34c3637adb0cfcd4d5da9c1b2aaddfbaa83e525997ff701d0f7bdd8b6a1699a2",
+      "distributed_bytes": 1169,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/native_regressions/zero_cycle_two_vertices_generation_execution.json",
+      "original_sha256": "2962b2a9cfa234c927ddb354f9b60246b809cb3e5ab71fa9cf6fa1f0b22febb1",
+      "original_bytes": 943,
+      "distributed_sha256": "e8de0744579d57ead75977439922d27748091cb9d2a5422e6ef9bea828547323",
+      "distributed_bytes": 853,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/prepare_cases.py",
+      "original_sha256": "2bba82ea92ec4630debde67c42d35127b833dd68434b6f83cf539e887b9fb3d7",
+      "original_bytes": 7189,
+      "distributed_sha256": "6ebbd40b653f02ee529afe86c7eae4f1160644e39d5504f5d6966752f1627a6b",
+      "distributed_bytes": 7191,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged.",
+        "Reworded docstring and protocol execution prerequisite; fixed cases, seeds, numeric checks and algorithm unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/results/SUMMARY.json",
+      "original_sha256": "6d74d29fbc0a54f1cb99bf22ba9d37614e4a3b69c64b3bac6b257c739e30618d",
+      "original_bytes": 1873,
+      "distributed_sha256": "364e4faadada90013e7bd6c12cf3febe163be07a2811e81aa2fda2b72954b8d6",
+      "distributed_bytes": 1808,
+      "changes": [
+        "Recorded runtime path or coordination wording replaced by a portable scientific representation; numeric values unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/run_invariant_qa.py",
+      "original_sha256": "b1d5711d776e1a0f49f9a4dc8573bd24dd2e68faea9754eb10d4896fe2365972",
+      "original_bytes": 9085,
+      "distributed_sha256": "c7d89fcb516a663e79d15942caa6e4342c19c0f916bc15080e832d2d756f327b",
+      "distributed_bytes": 9118,
+      "changes": [
+        "Removed private coordination language from docstring/comment; executable AST unchanged."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/PRE_EXECUTION_MANIFEST.json",
+      "original_sha256": "5c5ed8cc4d44e768fc139fc2328b4032ef8a839c288786af4e103bb2093838ac",
+      "original_bytes": 745,
+      "distributed_sha256": "48fde7d94576c7152faa422d5bd20bda58f2d42b216e2213ff30e4e05f3f2c95",
+      "distributed_bytes": 745,
+      "changes": [
+        "Current presentation input manifest; original is separately identified, not overwritten in historical record."
+      ]
+    },
+    {
+      "path": "companion/protocol/ac3_repair_protocol.json",
+      "original_sha256": "2d823f5bcff108e53ec6b9f506dc69999885c65b01b90c03f1ad93eaa4065e3f",
+      "original_bytes": 3932,
+      "distributed_sha256": "9e9ad3c3b316ee9a5f8fd3f7e981456b9bb9b76fdff4a7e0b0a8ac6908de77d6",
+      "distributed_bytes": 3727,
+      "changes": [
+        "Derived public scientific protocol: removed administrative authorisation/external-action fields; all scientific numerical and operational conditions retained.",
+        "unchanged[2]: administrative packaging scope restated as scientific preservation scope"
+      ]
+    },
+    {
+      "path": "companion/reproduction/run_ac3.py",
+      "original_sha256": "5eeb6ce0c420aa69d6fc46d5960af7f282d83e28b5665742adec495a6ebe8e29",
+      "original_bytes": 26162,
+      "distributed_sha256": "09ae865b6b48d00667ee046d999901f41406c51d0d9b390ca99b2a45d2469040",
+      "distributed_bytes": 26853,
+      "changes": [
+        "Explicit execution guards retained from the validated patch.",
+        "Only the protocol identity constant is adapted to the labelled public scientific protocol; original and intermediate source bytes are preserved."
+      ],
+      "validated_guard_patch_sha256": "5c73808773167312ee54353a452a97ad38f436ca8a636f77f7fdc6d42bd7be33"
+    },
+    {
+      "path": "companion/protocol/phase3_protocol.json",
+      "original_sha256": "e71dca82dce343f404abcfd307337482ebc08c95a62be1827e37d2a9a039590f",
+      "original_bytes": 10005,
+      "distributed_sha256": "ad378fd5eb7a936c461e36d6e66e06381de4b3353e3a240460e2a9966358d189",
+      "distributed_bytes": 9860,
+      "changes": [
+        "Derived public scientific protocol: removed administrative authorisation/external-action fields; all scientific numerical and operational conditions retained."
+      ]
+    },
+    {
+      "path": "companion/reproduction/run_phase3.py",
+      "original_sha256": "0ff48ce4b3dd8f53f70c1893a2719f152b324b966abffa20a23d2c89540463f5",
+      "original_bytes": 23985,
+      "distributed_sha256": "8ea8bc47276318ecf315722a9574a0b1315cecca6de1a506448d2abcb1ce7de7",
+      "distributed_bytes": 23985,
+      "changes": [
+        "Historical runner algorithm retained.",
+        "Only the protocol identity constant is adapted to the labelled public scientific protocol; original and intermediate source bytes are preserved."
+      ],
+      "validated_guard_patch_sha256": null
+    },
+    {
+      "path": "docs/Shortest_Path_Validation.md",
+      "original_path": "shortest_path_independent_qa/POST_EXECUTION_REAUDIT.md",
+      "original_sha256": "ae3aa81a0691c1e521c3a98fa06d65ca986975c9060f18289b6493069bc0252e",
+      "original_bytes": 8454,
+      "distributed_sha256": "9971329f723ea69018dcf47de93bcbbe02085fd6b82cc17b53150a31f3930e52",
+      "distributed_bytes": 6962,
+      "changes": [
+        "Scientific presentation of the retained validation findings, invariant discussion, adverse examples and limitations; administrative coordination prose omitted."
+      ]
+    },
+    {
+      "path": "docs/HISTORICAL_SOURCES.json",
+      "original_path": "HISTORICAL_SOURCE_MAP.json",
+      "original_sha256": "94fcbcc0e19c93520424620488e9df515e8ff7040acf5558549134f95d88da2e",
+      "original_bytes": 2653,
+      "distributed_sha256": "b5d320715f237259128cf0e505b838fc3a05e15a987ba5d22ba1d1d1391405c5",
+      "distributed_bytes": 3979,
+      "changes": [
+        "Scientific historical input/archive identities restated under current navigation; original bytes and source identities retained."
+      ]
+    },
+    {
+      "path": "shortest_path_independent_qa/HISTORICAL_INPUT_MANIFEST.json",
+      "original_path": "shortest_path_independent_qa/PRE_EXECUTION_MANIFEST.json",
+      "original_sha256": "5c5ed8cc4d44e768fc139fc2328b4032ef8a839c288786af4e103bb2093838ac",
+      "original_bytes": 745,
+      "distributed_sha256": "5c5ed8cc4d44e768fc139fc2328b4032ef8a839c288786af4e103bb2093838ac",
+      "distributed_bytes": 745,
+      "changes": [
+        "Exact original pre-execution manifest preserved under an explicit historical name, separate from the current presentation manifest."
+      ]
+    }
+  ]
+}

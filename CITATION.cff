@@ -1,41 +1,21 @@
 cff-version: 1.2.0
-message: "Please cite the published OPTL-R1-20261017 companion using preferred-citation below. This source engine is version 0.6.2; the unchanged standalone checker is version 0.6.1. Cite retained historical 0.6.1 evidence separately."
-title: "Pareto Support Proofs: exact certificates and standalone verification"
+message: "Cite version 0.6.4 using its verified version DOI if one is published. Otherwise cite this version, the repository URL and the SHA-256 of the exact asset. Historical version identifiers are in CITATION.md."
+title: "Pareto Support Proofs: exact certificates and reproducible evidence"
 type: software
+version: "0.6.4"
 authors:
-  - family-names: Clim
-    given-names: Antonio
+  - family-names: "Clim"
+    given-names: "Antonio"
     orcid: "https://orcid.org/0000-0003-4745-0431"
-    affiliation: "Bucharest University of Economic Studies"
-version: 0.6.2
-license: BSD-3-Clause
-abstract: >-
-  An exact generator, a standalone checker, machine-readable schemas and
-  retained computational evidence for proof objects of non-negative
-  weighted-sum supportability and unsupportedness in finite multi-objective
-  optimisation.
-keywords:
-  - multi-objective optimisation
-  - weighted-sum supportability
-  - unsupportedness
-  - proof certificates
-  - exact verification
-  - reproducibility
-repository-code: https://github.com/antonioclim/pareto-support-proofs
-url: https://github.com/antonioclim/pareto-support-proofs
-preferred-citation:
-  type: software
-  title: 'Pareto Support Proofs: repaired R1 controlled-reproduction companion'
-  authors:
-  - family-names: Clim
-    given-names: Antonio
-    orcid: https://orcid.org/0000-0003-4745-0431
-    affiliation: Bucharest University of Economic Studies
-  version: OPTL-R1-20261017
-  doi: 10.5281/zenodo.23440598
-  date-released: '2026-10-17'
-  url: https://zenodo.org/records/23440598
-  repository-code: https://github.com/antonioclim/pareto-support-proofs
-  license:
+    affiliation: "Department of Economic Informatics and Cybernetics, Bucharest University of Economic Studies, Bucharest, Romania"
+    email: "antonio.clim@csie.ase.ro"
+repository-code: "https://github.com/antonioclim/pareto-support-proofs"
+license:
   - BSD-3-Clause
   - CC-BY-4.0
+keywords:
+  - multi-objective optimisation
+  - weighted-sum unsupportedness
+  - exact certificates
+  - reproducibility
+abstract: "Generator and separate arithmetic checker for finite multi-objective weighted-sum supportability, with exact proof objects, retained negative evidence, protocols, data, figure sources and controlled reproduction. Distribution 0.6.4 adds exact construction checks for bi-objective mass bounds and an efficient unimodular family while retaining engine 0.6.2, checker 0.6.1 and the existing computational records."

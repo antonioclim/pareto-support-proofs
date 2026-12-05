@@ -1,0 +1,71 @@
+{
+  "canonicalisation": "psp-json-c14n-1",
+  "format": "pareto-support-generation-trace",
+  "iterations": [
+    {
+      "added_difference": [
+        "8",
+        "-18"
+      ],
+      "added_pool_index": 0,
+      "iteration": 1,
+      "oracle_adapter": "explicit_enumeration_exact_v1",
+      "oracle_decision": {
+        "id": "x2"
+      },
+      "oracle_gap": "-5/1",
+      "oracle_outcome": [
+        "27",
+        "-9"
+      ],
+      "oracle_proof_type": "explicit_enumeration_v1",
+      "oracle_trust_level": "P1_FULLY_CHECKABLE",
+      "pool_size_after": 1,
+      "pool_size_before": 0,
+      "restricted_margin": "8/1",
+      "restricted_weights": [
+        "1/1",
+        "0/1"
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ]
+    },
+    {
+      "added_difference": [
+        "-12",
+        "12"
+      ],
+      "added_pool_index": 1,
+      "certificate_support": 2,
+      "dual_margin": "-12/5",
+      "iteration": 2,
+      "oracle_adapter": "explicit_enumeration_exact_v1",
+      "oracle_decision": {
+        "id": "x1"
+      },
+      "oracle_gap": "-12/1",
+      "oracle_outcome": [
+        "7",
+        "21"
+      ],
+      "oracle_proof_type": "explicit_enumeration_v1",
+      "oracle_trust_level": "P1_FULLY_CHECKABLE",
+      "pool_size_after": 2,
+      "pool_size_before": 1,
+      "restricted_margin": "-12/5",
+      "restricted_weights": [
+        "3/5",
+        "2/5"
+      ],
+      "termination": "negative_sparse_witness",
+      "weights": [
+        "1/1",
+        "0/1"
+      ]
+    }
+  ],
+  "result": "nonnegative_weight_unsupported",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,18 @@
+{
+  "all_parsed": true,
+  "files": [
+    "engine_v0.6.2/src/pareto_support_proofs/__init__.py",
+    "engine_v0.6.2/src/pareto_support_proofs/canonical.py",
+    "engine_v0.6.2/src/pareto_support_proofs/cli_generate.py",
+    "engine_v0.6.2/src/pareto_support_proofs/exact.py",
+    "engine_v0.6.2/src/pareto_support_proofs/generator.py",
+    "engine_v0.6.2/src/pareto_support_proofs/instance.py",
+    "engine_v0.6.2/src/pareto_support_proofs/oracles.py",
+    "engine_v0.6.2/src/pareto_support_proofs/study_instances.py",
+    "engine_v0.6.2/checker/verify_certificate.py",
+    "reproduction/diagnostics.py",
+    "reproduction/independent_negative.py",
+    "reproduction/run_ac3.py",
+    "reproduction/run_phase3.py"
+  ]
+}
